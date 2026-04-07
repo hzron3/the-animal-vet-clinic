@@ -19,147 +19,147 @@ export default function SurgeryPage() {
     <ServicePageLayout
       badge="Surgical services"
       badgeIcon={FaCut}
-      title="Spay, Neuter & Surgery"
-      tagline="Skilled hands. Safe procedures. Faster recovery."
-      heroImage="https://placedog.net/200"
+      title="Spay Neuter and Surgery"
+      tagline="Skilled hands, safe procedures, faster recovery"
+      heroImage="/gallery/surgery-1.jpg"
       heroImageAlt="Veterinary surgical suite at The Animal Doctor"
       intro={[
-        "Surgery is often the most anxiety-inducing part of pet ownership — for you and your animal. Our goal is to make the experience as safe, transparent, and comfortable as possible, from the pre-operative consultation through to the final suture check.",
-        "Our surgical suite is equipped with modern anaesthetic monitoring (pulse oximetry, capnography, ECG, blood pressure), heated surgery tables to maintain body temperature, and a dedicated recovery ward where your pet wakes up under the watch of a trained veterinary nurse.",
-        "Spaying and neutering are among the most common procedures we perform. Beyond preventing unwanted litters, sterilisation significantly reduces the risk of mammary tumours, pyometra (a life-threatening uterine infection), testicular cancer, and roaming-related injuries. We recommend spaying or neutering most pets between 6 and 12 months of age.",
-        "We also perform a wide range of soft-tissue surgeries — mass and tumour removals, wound repairs, abscess drainage, foreign-body extractions (yes, dogs really do swallow socks), bladder-stone removal, and eye surgeries. Every surgical patient receives a thorough pre-operative blood screen, a tailored anaesthetic plan, multi-modal pain management, and a clear take-home recovery guide.",
+        "Surgery can be a stressful experience for pets and owners alike. Our goal is to make every procedure as safe and comfortable as possible, guiding you from the pre-operative consultation to full recovery.",
+        "Our surgical suite is equipped with state-of-the-art anaesthetic monitoring including pulse oximetry, capnography, electrocardiography, and blood pressure measurement. Heated tables maintain optimal body temperature and a dedicated recovery ward ensures your pet awakens safely under the watch of a trained veterinary nurse.",
+        "Spaying and neutering are routine procedures with far-reaching health benefits. Beyond preventing unwanted litters, sterilisation reduces the risk of mammary tumors, uterine infections, testicular cancer, and injuries from roaming. We recommend spaying or neutering most pets between six and twelve months of age, adjusted for breed and size.",
+        "We also perform a wide range of soft tissue surgeries including mass removals, wound repairs, abscess drainage, foreign body extraction, bladder stone removal, and eye surgeries. Each patient undergoes thorough pre-operative blood screening, a tailored anaesthetic plan, multi-layered pain management, and a clear take-home recovery guide to ensure the best outcomes.",
       ]}
       highlights={[
         {
           icon: FaHeartbeat,
           title: "Continuous vital monitoring",
           description:
-            "Heart rate, oxygen saturation, CO₂, blood pressure, and temperature are tracked every minute throughout surgery.",
+            "Heart rate, oxygen levels, carbon dioxide, blood pressure, and body temperature are monitored throughout the procedure for safety and precision.",
         },
         {
           icon: FaFlask,
-          title: "Pre-surgical blood screening",
+          title: "Pre-surgical blood evaluation",
           description:
-            "Every surgical patient gets blood work to ensure kidneys, liver, and blood cells can handle anaesthesia safely.",
+            "Blood tests ensure the kidneys, liver, and blood cells are ready for anaesthesia and help identify potential risks before surgery begins.",
         },
         {
           icon: FaThermometerHalf,
           title: "Heated surgery tables",
           description:
-            "Maintaining core body temperature during surgery reduces complications and speeds up recovery.",
+            "Maintaining body warmth reduces complications and supports faster recovery after surgery.",
         },
         {
           icon: FaPills,
-          title: "Multi-modal pain management",
+          title: "Comprehensive pain management",
           description:
-            "We combine local anaesthesia, systemic painkillers, and anti-inflammatories so your pet wakes up comfortable.",
+            "We combine local anaesthesia, systemic pain relief, and anti-inflammatory medication so your pet remains comfortable throughout and after surgery.",
         },
         {
           icon: FaBed,
           title: "Supervised recovery ward",
           description:
-            "A calm, warm, nurse-monitored space where your pet recovers before going home with you.",
+            "Pets wake up in a calm, warm environment with trained nurses monitoring their recovery until they are ready to return home.",
         },
         {
           icon: FaUserMd,
-          title: "Clear post-op guidance",
+          title: "Clear post-operative guidance",
           description:
-            "A printed recovery plan, medication schedule, wound-care instructions, and a free follow-up suture check.",
+            "Each surgery comes with a printed recovery plan, medication schedule, wound-care instructions, and a complimentary follow-up suture check.",
         },
       ]}
       includes={[
-        "Pre-operative consultation",
-        "Blood work (CBC + chemistry panel)",
-        "IV catheter & fluid support",
-        "General anaesthesia with monitoring",
-        "The surgical procedure itself",
-        "Intra-operative pain management",
-        "Recovery ward observation",
-        "Take-home medications (pain, antibiotics)",
-        "E-collar / body suit if needed",
-        "Free post-op suture check visit",
+        "Pre-operative consultation and evaluation",
+        "Complete blood work including complete blood count and chemistry panel",
+        "Intravenous catheter and fluid therapy",
+        "General anaesthesia with continuous monitoring",
+        "The surgical procedure tailored to your pet",
+        "Intra-operative pain relief",
+        "Observation in the recovery ward",
+        "Take-home medications including pain relief and antibiotics",
+        "E-collar or protective suit if required",
+        "Complimentary post-operative suture check",
       ]}
       process={[
         {
           step: 1,
-          title: "Consultation & blood work",
+          title: "Consultation and pre-operative assessment",
           description:
-            "We assess your pet, discuss the procedure, run pre-surgical labs, and answer all your questions.",
+            "We evaluate your pet, discuss the planned procedure, perform necessary blood work, and answer all your questions to ensure peace of mind.",
         },
         {
           step: 2,
           title: "Day of surgery",
           description:
-            "Drop off in the morning (fasted). We prep, administer anaesthesia, and perform the procedure with full monitoring.",
+            "Drop off your pet in the morning after fasting. We prepare, administer anaesthesia, and carry out the surgery with full monitoring throughout.",
         },
         {
           step: 3,
-          title: "Recovery & discharge",
+          title: "Recovery and discharge",
           description:
-            "Your pet wakes up in our supervised ward. We call you when they're ready, explain home care, and send medications.",
+            "Pets wake up safely in our supervised ward. We call you with updates, explain home care, and provide all medications before you take your pet home.",
         },
         {
           step: 4,
-          title: "Post-op check",
+          title: "Post-operative follow-up",
           description:
-            "Return in 10–14 days for suture removal and a final wound check — included in the surgical fee.",
+            "Return in ten to fourteen days for suture removal and final wound assessment. This visit is included in the surgical fee.",
         },
       ]}
-      pricingNote="Spay/neuter from KSh 5,000 (cats) / KSh 8,000 (dogs). Soft-tissue surgeries quoted individually after consultation. All prices include blood work, anaesthesia, monitoring, and post-op check."
+      pricingNote="Spay and neuter procedures start from KSh 5,000 for cats and KSh 8,000 for dogs. Soft tissue surgeries are quoted individually after consultation. Prices include blood work, anaesthesia, monitoring, and post-operative follow-up."
       gallery={[
-        { src: "https://placedog.net/201", alt: "Surgical suite preparation" },
+        { src: "/gallery/surgery-1.jpg", alt: "Surgical suite preparation" },
         {
-          src: "https://placedog.net/202",
-          alt: "Anaesthetic monitoring during procedure",
+          src: "/gallery/surgery-2.jpg",
+          alt: "Monitoring pet during surgery",
         },
         {
-          src: "https://placedog.net/203",
-          alt: "Post-operative recovery ward",
+          src: "/gallery/surgery-3.jpg",
+          alt: "Recovery ward with attentive nurse",
         },
         {
-          src: "https://placedog.net/204",
-          alt: "Pet discharged after successful surgery",
+          src: "/gallery/surgery-4.jpg",
+          alt: "Pet leaving clinic after successful surgery",
         },
       ]}
       faqs={[
         {
-          q: "What age should I spay or neuter my pet?",
-          a: "We generally recommend between 6 and 12 months, but the ideal timing depends on breed, size, and health. Large-breed dogs may benefit from waiting slightly longer. We'll advise during your consultation.",
+          q: "What is the best age for spaying or neutering?",
+          a: "Most pets benefit from sterilisation between six and twelve months. The ideal timing depends on breed, size, and individual health. Large breeds may benefit from a slightly later procedure. We advise during consultation.",
         },
         {
           q: "Is anaesthesia safe for my pet?",
-          a: "Modern veterinary anaesthesia is very safe. We run pre-surgical blood work to check organ function, use the safest available drug protocols, and monitor vital signs continuously throughout. Serious complications are rare.",
+          a: "Modern anaesthesia in veterinary medicine is very safe. Pre-surgical blood work checks organ function, and we monitor vital signs continuously. Serious complications are rare.",
         },
         {
-          q: "How long is the recovery?",
-          a: "Most spay/neuter patients are back to normal activity within 10–14 days. More complex surgeries vary — we'll give you a specific timeline. Restricted activity and an e-collar are usually needed to protect the wound.",
+          q: "How long does recovery take?",
+          a: "Most pets return to normal activity within ten to fourteen days after spay or neuter surgery. More complex procedures have longer recovery times. Activity should be limited and an e-collar used to protect the wound.",
         },
         {
           q: "Can I visit my pet during recovery?",
-          a: "We find that pets recover fastest in a calm, quiet environment, so we don't allow in-ward visits. However, we'll call you with updates and send a photo when they're awake and comfortable.",
+          a: "Pets recover fastest in a quiet environment. In-ward visits are not allowed, but we provide updates and photos when your pet is awake and comfortable.",
         },
         {
-          q: "What if there's an emergency during surgery?",
-          a: "We have emergency drugs, oxygen, and resuscitation equipment at the surgical table at all times. Our team is trained in veterinary CPR. We'll always call you immediately if anything unexpected arises.",
+          q: "What happens if there is an emergency during surgery?",
+          a: "We have emergency medications, oxygen, and resuscitation equipment ready. Our team is trained in veterinary CPR and we will contact you immediately if anything unexpected occurs.",
         },
       ]}
       related={[
         {
           name: "Wellness Exams",
           href: "/our-services/wellness-service",
-          description: "Pre-surgical health assessments",
+          description: "Pre-surgical health assessment",
           icon: FaHeart,
         },
         {
-          name: "Lab & Diagnostics",
+          name: "Lab and Diagnostics",
           href: "/our-services/diagnostics-service",
-          description: "Blood work & imaging",
+          description: "Blood work and imaging",
           icon: FaFlask,
         },
         {
-          name: "Emergency & Critical Care",
+          name: "Emergency and Critical Care",
           href: "/our-services/emergency-service",
-          description: "24/7 emergency surgery",
+          description: "Rapid response emergency surgery",
           icon: MdEmergency,
         },
       ]}

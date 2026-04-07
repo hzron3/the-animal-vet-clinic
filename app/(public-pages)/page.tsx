@@ -6,10 +6,8 @@ import {
   StatsSection,
   SpecialServicesSection,
   TestimonialsSection,
-  TeamSection,
   AppointmentSection,
   RecentNewsSection,
-  BottomCTASection,
 } from "../components/home-sections";
 
 const Home = () => {
@@ -22,10 +20,9 @@ const Home = () => {
       <StatsSection />
       <SpecialServicesSection />
       <TestimonialsSection />
-      {/* <TeamSection /> */}
+
       <AppointmentSection />
       <RecentNewsSection />
-      {/* <BottomCTASection /> */}
     </>
   );
 };

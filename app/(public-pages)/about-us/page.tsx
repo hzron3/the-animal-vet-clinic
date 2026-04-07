@@ -52,11 +52,6 @@ const TEAM = [
     img: "/profile-placeholder.avif",
   },
   {
-    name: "Dr. Kevin Mwangi",
-    role: "Large Animal & Farm Vet",
-    img: "/profile-placeholder.avif",
-  },
-  {
     name: "Lucy Njeri",
     role: "Veterinary Nurse",
     img: "/profile-placeholder.avif",
@@ -78,7 +73,7 @@ const TEAM = [
   },
   {
     name: "Fatuma Hassan",
-    role: "Livestock Outreach Coordinator",
+    role: "Pet Wellness Coordinator",
     img: "/profile-placeholder.avif",
   },
 ];
@@ -87,32 +82,32 @@ const VALUES = [
   {
     icon: FaHeart,
     title: "Compassion first",
-    desc: "Every animal — whether a Nairobi apartment cat or a herd of dairy cattle in Kiambu — deserves gentle, stress-free care.",
+    desc: "Every pet — whether a city apartment cat or a family dog — deserves gentle, stress-free care.",
   },
   {
     icon: FaShieldAlt,
     title: "Honest guidance",
-    desc: "We explain every diagnosis, every option, and every cost before we proceed. No surprises, no upselling.",
+    desc: "We explain every diagnosis, every option, and every cost before proceeding. No surprises, no upselling.",
   },
   {
     icon: FaClock,
     title: "Always available",
-    desc: "Emergencies don't wait for business hours. Our on-call line is open 24/7 for critical cases.",
+    desc: "We prioritize your pet’s health and are here to answer questions or schedule urgent care when needed.",
   },
   {
     icon: FaHandHoldingHeart,
     title: "Community rooted",
-    desc: "We run free vaccination drives in Kibera, Mathare, and rural Kiambu because access to vet care shouldn't depend on your postcode.",
+    desc: "We run pet wellness and vaccination drives in South B and neighboring communities to make care accessible to all.",
   },
   {
     icon: FaPaw,
     title: "Preventive mindset",
-    desc: "Regular check-ups, timely vaccinations, and nutrition advice keep your animals healthy and your vet bills low.",
+    desc: "Routine check-ups, timely vaccinations, and nutrition guidance keep your pets healthy and happy.",
   },
   {
     icon: FaStethoscope,
     title: "Modern practice",
-    desc: "In-house lab, digital X-ray, ultrasound, and a fully equipped surgical suite — right here in Nairobi.",
+    desc: "Our fully equipped clinic features an in-house lab, digital X-ray, ultrasound, and a surgical suite for comprehensive care.",
   },
 ];
 
@@ -163,7 +158,7 @@ const AboutUs = () => {
       {/* ── Background decorative blob ── */}
       <div className="relative mx-auto max-w-7xl overflow-x-hidden">
         <div
-          className="absolute -top-44 -right-60 h-60 w-[36rem] rotate-[-10deg] transform-gpu rounded-full blur-3xl md:right-0"
+          className="absolute -top-44 -right-60 h-60 w-[36rem] rotate-[-10deg] transform-gpu rounded-xl blur-3xl md:right-0"
           style={{
             background: `linear-gradient(115deg, ${C.beigeLt} 28%, ${C.green} 70%, ${C.greenDark} 100%)`,
             opacity: 0.45,
@@ -177,15 +172,15 @@ const AboutUs = () => {
       <div id="story" className="scroll-mt-20 mt-16 px-6 pt-20 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-7xl">
           <h1
-            className="text-4xl font-bold tracking-tighter text-pretty sm:text-6xl"
+            className="text-3xl font-bold tracking-tighter text-pretty sm:text-4xl"
             style={{ color: C.navy }}
           >
-            Trusted animal care, rooted in Nairobi.
+            Lorem ipsum dolor sit amet.
           </h1>
-          <p className="mt-6 max-w-3xl text-2xl font-medium text-gray-500">
-            The Animal Doctor Vet Clinic has been keeping pets healthy, farmers
-            productive, and animals safe across Nairobi and Central Kenya since
-            2018.
+          <p className="mt-6 max-w-3xl text-xl font-medium text-gray-500">
+            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat.
           </p>
 
           <section className="mt-16 grid grid-cols-1 lg:grid-cols-2 lg:gap-12">
@@ -198,26 +193,22 @@ const AboutUs = () => {
                 Our story
               </h2>
               <p className="mt-6 text-sm/6 text-gray-600">
-                The Animal Doctor started in a converted Westlands garage with
-                one examination table, a borrowed microscope, and a conviction
-                that Nairobi deserved a vet clinic that treats every animal —
-                and every owner — with equal respect.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
               </p>
               <p className="mt-8 text-sm/6 text-gray-600">
-                Dr.&nbsp;Sarah Kamau had spent five years working at government
-                veterinary stations across Kenya. She saw first-hand how
-                difficult it was for pet owners and smallholder farmers alike to
-                access reliable, affordable vet care. Clinics were under-
-                equipped, referrals took weeks, and farm visits were almost
-                non-existent.
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia deserunt
+                mollit anim id est laborum.
               </p>
               <p className="mt-8 text-sm/6 text-gray-600">
-                Today, our clinic in Nairobi's Westlands area serves thousands
-                of clients — from apartment-dwelling dog parents to dairy
-                farmers in Kiambu County. We've grown to a team of 15, invested
-                in an in-house diagnostic lab, and operate a dedicated mobile
-                unit for farm and livestock calls. The garage is long gone; the
-                ethos is exactly the same.
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi architecto beatae
+                vitae dicta sunt explicabo.
               </p>
             </div>
 
@@ -339,25 +330,21 @@ const AboutUs = () => {
           <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-2">
             <div className="max-w-lg">
               <p className="text-sm/6 text-gray-600">
-                Dr.&nbsp;Sarah Kamau graduated from the University of Nairobi's
-                Faculty of Veterinary Medicine in 2013. After rotations at the
-                Kenya Veterinary Vaccines Production Institute and field
-                postings in Nakuru and Nyandarua Counties, she returned to
-                Nairobi determined to open a practice that bridged the gap
-                between companion-animal medicine and livestock care.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
               </p>
               <p className="mt-8 text-sm/6 text-gray-600">
-                In 2018, she founded The Animal Doctor with a single goal: make
-                quality veterinary care accessible to every pet owner and farmer
-                who walks through the door — or needs a vet to come to the farm.
-                Eight years later, the clinic has grown into one of Nairobi's
-                most trusted practices, handling everything from puppy
-                vaccinations to complex bovine surgeries.
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia deserunt
+                mollit anim id est laborum.
               </p>
               <div className="mt-6">
                 <Link
                   href="/book-appointment"
-                  className="inline-flex items-center justify-center rounded-full border border-transparent px-5 py-2.5 text-base font-semibold text-white shadow-md transition hover:opacity-90"
+                  className="inline-flex items-center justify-center rounded-xl border border-transparent px-5 py-2.5 text-base font-semibold text-white shadow-md transition hover:opacity-90"
                   style={{ backgroundColor: C.green }}
                 >
                   Book an appointment
@@ -423,8 +410,8 @@ const AboutUs = () => {
             A look inside the clinic.
           </h3>
           <p className="mt-6 max-w-3xl text-2xl font-medium text-gray-500">
-            From our modern Westlands facility to farm calls across Kiambu —
-            here's where the work happens.
+            From our modern South B clinic — here’s where compassionate care for
+            your pets happens every day.
           </p>
 
           <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:gap-6">
@@ -471,7 +458,7 @@ const AboutUs = () => {
           <div className="mt-8 text-center">
             <Link
               href="/our-gallery"
-              className="inline-flex items-center gap-2 rounded-full border px-5 py-2.5 text-sm font-semibold transition hover:bg-gray-50"
+              className="inline-flex items-center gap-2 rounded-xl border px-5 py-2.5 text-sm font-semibold transition hover:bg-gray-50"
               style={{ borderColor: C.green, color: C.green }}
             >
               View full gallery
@@ -481,9 +468,8 @@ const AboutUs = () => {
         </div>
       </div>
 
-      {/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-          SECTION 5 — LOCATION & HOURS
-      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
+      {/* SECTION 5 — LOCATION & HOURS */}
+
       <div id="location" className="scroll-mt-20 mt-32 px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-7xl">
           <h2 className="font-mono text-xs/5 font-semibold uppercase tracking-widest text-gray-500">
@@ -497,29 +483,15 @@ const AboutUs = () => {
           </h3>
 
           <div className="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-2">
-            {/* Map placeholder */}
-            <div
-              className="aspect-[4/3] overflow-hidden rounded-2xl shadow-lg lg:aspect-auto lg:h-full"
-              style={{ backgroundColor: C.cream }}
-            >
-              {/* Replace with an <iframe> Google Maps embed or a Next.js map component */}
-              <div className="flex size-full items-center justify-center">
-                <div className="text-center">
-                  <FaMapMarkerAlt
-                    className="mx-auto h-10 w-10"
-                    style={{ color: C.green }}
-                  />
-                  <p
-                    className="mt-3 text-sm font-semibold"
-                    style={{ color: C.greenDark }}
-                  >
-                    Westlands, Nairobi
-                  </p>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Map embed goes here
-                  </p>
-                </div>
-              </div>
+            {/* Map */}
+            <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-lg lg:aspect-auto lg:h-full">
+              <iframe
+                src="https://www.google.com/maps?q=South%20B,%20Nairobi&output=embed"
+                className="w-full h-full border-0"
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
             </div>
 
             {/* Hours & address card */}
@@ -532,9 +504,9 @@ const AboutUs = () => {
                   The Animal Doctor Vet Clinic
                 </h4>
                 <address className="mt-3 text-sm/6 not-italic text-gray-600">
-                  1st Floor, Unga House
+                  1st Floor, XYC House
                   <br />
-                  Westlands Road, Nairobi
+                  South B, Nairobi
                   <br />
                   Kenya
                 </address>
@@ -585,14 +557,14 @@ const AboutUs = () => {
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   href="/book-appointment"
-                  className="inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
+                  className="inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
                   style={{ backgroundColor: C.green }}
                 >
                   Book an appointment
                 </Link>
                 <Link
                   href="https://wa.me/254700000000"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-sm font-semibold transition hover:bg-gray-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border px-5 py-2.5 text-sm font-semibold transition hover:bg-gray-50"
                   style={{ borderColor: C.green, color: C.green }}
                 >
                   <svg
@@ -611,9 +583,8 @@ const AboutUs = () => {
         </div>
       </div>
 
-      {/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-          SECTION 6 — CTA / TESTIMONIAL
-      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */}
+      {/* SECTION 6 — CTA / TESTIMONIAL */}
+
       <div className="my-32 px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-7xl">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_24rem]">
@@ -636,14 +607,14 @@ const AboutUs = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   href="/book-appointment"
-                  className="inline-flex items-center justify-center rounded-full px-6 py-3 text-base font-semibold text-white shadow-md transition hover:opacity-90"
+                  className="inline-flex items-center justify-center rounded-xl px-6 py-3 text-base font-semibold text-white shadow-md transition hover:opacity-90"
                   style={{ backgroundColor: C.green }}
                 >
                   Book an appointment
                 </Link>
                 <Link
                   href="tel:+254700000000"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3 text-base font-semibold transition hover:bg-gray-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3 text-base font-semibold transition hover:bg-gray-50"
                   style={{ borderColor: C.green, color: C.green }}
                 >
                   <FaMedkit className="h-4 w-4" />
@@ -669,15 +640,15 @@ const AboutUs = () => {
               <figure className="relative p-10">
                 <blockquote>
                   <p className="text-xl/7 text-white">
-                    &ldquo;I drove from Thika with a very sick German Shepherd
-                    at 11&nbsp;pm. Dr.&nbsp;Joseph was already prepping surgery
-                    by the time I arrived. My dog is alive because of this
-                    team.&rdquo;
+                    &ldquo;The team at The Animal Doctor Vet Clinic took such
+                    great care of my Labrador. They were professional, patient,
+                    and explained every step of the treatment. I felt completely
+                    confident leaving my pet in their hands.&rdquo;
                   </p>
                 </blockquote>
                 <figcaption className="mt-6 border-t border-white/20 pt-6">
                   <p className="text-sm/6 font-semibold text-white">
-                    Michael Wainaina
+                    Mary Kwamboka
                   </p>
                   <p className="text-sm/6 font-medium">
                     <span
@@ -686,7 +657,7 @@ const AboutUs = () => {
                         backgroundImage: `linear-gradient(to right, ${C.beigeLt} 28%, ${C.beige} 70%, ${C.green})`,
                       }}
                     >
-                      Pet parent, Thika
+                      Pet parent, South B
                     </span>
                   </p>
                 </figcaption>

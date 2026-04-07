@@ -170,7 +170,7 @@ export default function ServicePageLayout({
             {/* Text */}
             <div>
               <div
-                className="inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-semibold uppercase tracking-widest"
+                className="inline-flex items-center gap-2 rounded-xl px-3.5 py-1 text-xs font-semibold uppercase tracking-widest"
                 style={
                   isEmergency
                     ? { backgroundColor: "#FEE2E2", color: "#DC2626" }
@@ -195,7 +195,7 @@ export default function ServicePageLayout({
                 {isEmergency ? (
                   <Link
                     href="tel:+254700000000"
-                    className="inline-flex items-center gap-2 rounded-full bg-red-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors hover:bg-red-700"
+                    className="inline-flex items-center gap-2 rounded-xl bg-red-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition-colors hover:bg-red-700"
                   >
                     <FaPhoneAlt className="h-3.5 w-3.5" />
                     Call emergency line
@@ -203,7 +203,7 @@ export default function ServicePageLayout({
                 ) : (
                   <Link
                     href="/book-appointment"
-                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
+                    className="inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
                     style={{ backgroundColor: C.green }}
                   >
                     <FaCalendarAlt className="h-3.5 w-3.5" />
@@ -212,7 +212,7 @@ export default function ServicePageLayout({
                 )}
                 <Link
                   href="https://wa.me/254700000000"
-                  className="inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold transition-colors hover:bg-gray-50"
+                  className="inline-flex items-center gap-2 rounded-xl border px-6 py-3 text-sm font-semibold transition-colors hover:bg-gray-50"
                   style={{
                     borderColor: isEmergency ? "#DC2626" : C.green,
                     color: isEmergency ? "#DC2626" : C.green,
@@ -347,7 +347,7 @@ export default function ServicePageLayout({
                   style={{ backgroundColor: C.greenDark }}
                 >
                   <span
-                    className="flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white"
+                    className="flex h-8 w-8 items-center justify-center rounded-xl text-sm font-bold text-white"
                     style={{ backgroundColor: C.green }}
                   >
                     {s.step}
@@ -476,7 +476,7 @@ export default function ServicePageLayout({
             {isEmergency ? (
               <Link
                 href="tel:+254700000000"
-                className="inline-flex items-center gap-2 rounded-full bg-red-600 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-xl bg-red-600 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-red-700"
               >
                 <FaPhoneAlt className="h-3.5 w-3.5" />
                 Emergency: +254 700 000 000
@@ -484,7 +484,7 @@ export default function ServicePageLayout({
             ) : (
               <Link
                 href="/book-appointment"
-                className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
                 style={{ backgroundColor: C.green }}
               >
                 Book an appointment
@@ -492,7 +492,7 @@ export default function ServicePageLayout({
             )}
             <Link
               href="/our-services"
-              className="inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold transition-colors hover:bg-white"
+              className="inline-flex items-center gap-2 rounded-xl border px-6 py-3 text-sm font-semibold transition-colors hover:bg-white"
               style={{ borderColor: C.green, color: C.green }}
             >
               View all services

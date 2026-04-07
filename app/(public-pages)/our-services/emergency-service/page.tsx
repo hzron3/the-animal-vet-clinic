@@ -20,113 +20,113 @@ export default function EmergencyPage() {
       badge="24/7 Emergency"
       badgeIcon={MdEmergency}
       title="Emergency & Critical Care"
-      tagline="When every minute counts."
-      heroImage="https://placedog.net/456"
+      tagline="When every minute counts for your pet."
+      heroImage="/gallery/critical-care.jpg"
       heroImageAlt="Veterinary emergency treatment in progress"
       isEmergency
       intro={[
-        "Emergencies don't wait for business hours — and neither do we. Our on-call veterinary team is available 24 hours a day, 7 days a week for critical and life-threatening cases. If your pet is in distress, call our emergency line immediately and we'll guide you through first-aid steps while we prepare for your arrival.",
-        "Common emergencies we handle include road traffic accidents, poisoning and toxin ingestion, difficulty breathing, seizures, severe vomiting or diarrhoea (especially with blood), bloat (GDV), eye injuries, bite wounds, suspected broken bones, and collapse or sudden inability to walk.",
-        "Our emergency setup includes IV fluid therapy, oxygen supplementation, emergency surgical capability, a comprehensive pharmacy of critical-care medications, and in-house diagnostics (blood work and X-ray) available around the clock. We stabilise your pet first, then work through diagnostics methodically to identify the underlying cause.",
-        "If a case requires specialist referral — for example, advanced imaging (CT/MRI) or specialist surgery — we coordinate the transfer, share all records electronically, and follow up until your pet is safely in specialist care. You're never left navigating the system alone.",
+        "Pet emergencies can happen any time — and we are here 24/7. Our on-call veterinary team in South B is ready for life-threatening situations. Call our emergency line immediately, and we will guide you with first-aid instructions while preparing for your arrival.",
+        "We handle urgent situations like severe trauma, poisoning, difficulty breathing, seizures, collapse, severe vomiting or diarrhoea, bloat (GDV), eye injuries, and broken bones.",
+        "Our emergency setup includes IV fluid therapy, oxygen supplementation, critical-care medications, in-house diagnostics (blood work, X-ray) and immediate stabilisation. We prioritise saving lives while identifying the root cause.",
+        "If a case needs specialist care beyond our clinic, we coordinate referrals, share all records electronically, and ensure your pet transitions safely. You are never alone during an emergency.",
       ]}
       highlights={[
         {
           icon: FaPhoneAlt,
-          title: "24/7 emergency phone line",
+          title: "24/7 emergency hotline",
           description:
-            "One call connects you to an on-call vet who can assess urgency, talk you through first aid, and mobilise the team.",
+            "Call anytime to speak with an on-call vet who assesses urgency, guides first aid, and mobilises the team.",
         },
         {
           icon: FaAmbulance,
           title: "Rapid triage & stabilisation",
           description:
-            "On arrival, your pet is triaged immediately — pain relief, IV access, oxygen, and bleeding control take priority.",
+            "On arrival, pets are triaged immediately — pain relief, IV access, oxygen, and bleeding control are priority.",
         },
         {
           icon: FaTint,
-          title: "IV fluid & blood products",
+          title: "IV fluids & transfusions",
           description:
-            "Crystalloids, colloids, and emergency blood transfusion capability for shock, dehydration, and severe blood loss.",
+            "Crystalloids, colloids, and emergency blood transfusions available for shock, dehydration, or blood loss.",
         },
         {
           icon: FaLungs,
           title: "Oxygen therapy",
           description:
-            "Flow-by oxygen, nasal cannula, and oxygen cage for pets in respiratory distress — from asthma attacks to pneumonia.",
+            "Flow-by oxygen, nasal cannula, and oxygen cage for pets with respiratory distress.",
         },
         {
           icon: FaBolt,
           title: "Emergency surgery",
           description:
-            "Surgical capability on standby — GDV decompression, wound repair, C-sections, foreign body removal, and trauma surgery.",
+            "GDV decompression, wound repair, foreign body removal, trauma surgery, and other urgent procedures.",
         },
         {
           icon: FaHandHoldingMedical,
           title: "Specialist referral network",
           description:
-            "If your pet needs advanced care beyond our scope, we coordinate transfer and share records instantly.",
+            "We coordinate transfers to specialist facilities when needed and share all records for seamless care.",
         },
       ]}
       includes={[
         "24/7 telephone triage & first-aid guidance",
         "Immediate pain management on arrival",
-        "IV catheter placement & fluid therapy",
+        "IV catheter placement & fluids",
         "Oxygen supplementation",
         "Emergency blood work (CBC, chemistry)",
         "Emergency X-rays",
         "Wound management & stabilisation",
         "Emergency surgical capability",
-        "Toxin decontamination protocols",
-        "Post-emergency follow-up visit",
+        "Toxin treatment protocols",
+        "Post-emergency follow-up",
       ]}
       process={[
         {
           step: 1,
           title: "Call the emergency line",
           description:
-            "Call +254 700 000 000. An on-call vet assesses the situation and gives you immediate first-aid instructions.",
+            "Call +254 700 000 000. An on-call vet will assess your pet and guide you with first-aid instructions.",
         },
         {
           step: 2,
           title: "Arrival & triage",
           description:
-            "On arrival, your pet is assessed immediately. Pain relief, IV access, and stabilisation start right away.",
+            "Upon arrival, your pet is assessed immediately. Stabilisation and pain management begin right away.",
         },
         {
           step: 3,
           title: "Diagnostics & treatment",
           description:
-            "Blood work and imaging are run urgently. The vet explains findings and discusses treatment options with you.",
+            "Urgent blood work and imaging are performed. The vet explains findings and treatment options.",
         },
         {
           step: 4,
           title: "Monitoring & discharge",
           description:
-            "Your pet is monitored until stable. We discharge with clear home-care instructions and schedule a follow-up.",
+            "Your pet is monitored until stable and discharged with clear home-care instructions and follow-up advice.",
         },
       ]}
-      pricingNote="Emergency consultation from KSh 3,000 (after-hours surcharge applies). Treatment costs depend on the case — we discuss all costs transparently before proceeding with non-life-saving interventions."
+      pricingNote="Emergency consultation from KSh 3,000 (after-hours surcharge applies). Treatment costs depend on the case — all non-life-saving interventions are discussed upfront."
       faqs={[
         {
           q: "What counts as an emergency?",
-          a: "Any situation where your pet's life, breathing, or mobility is at immediate risk: road accidents, poisoning, difficulty breathing, seizures, severe bleeding, collapse, bloat, inability to urinate, prolonged labour, or eye injuries. When in doubt, call — we'd rather assess and reassure than have you wait too long.",
+          a: "Any situation threatening your pet’s life, breathing, or mobility: accidents, poisoning, seizures, collapse, bloat, severe bleeding, or inability to walk. When unsure, call immediately.",
         },
         {
           q: "What should I do while driving to the clinic?",
-          a: "Keep your pet warm and as still as possible. If there's bleeding, apply gentle pressure with a clean cloth. Don't give any medications unless the vet on the phone advises it. Drive carefully — your safety matters too.",
+          a: "Keep your pet warm and still. Apply gentle pressure if bleeding. Do not give medications unless instructed by the vet. Drive safely.",
         },
         {
-          q: "Is there an extra charge for after-hours emergencies?",
-          a: "Yes, an after-hours surcharge applies to cover on-call staffing. The consultation fee is discussed on arrival. We always prioritise stabilisation before discussing non-urgent costs.",
+          q: "Are there extra charges after hours?",
+          a: "Yes, after-hours surcharges cover on-call staffing. We prioritise stabilisation before discussing non-urgent costs.",
         },
         {
-          q: "Can you handle poisoning cases?",
-          a: "Yes. We carry activated charcoal, emetics, and specific antidotes for common toxins (rat poison, chocolate, lilies, tick/flea product overdose, human medications). Time is critical — call us immediately if you suspect poisoning.",
+          q: "Can you manage poisoning cases?",
+          a: "Yes. We have activated charcoal, emetics, and specific antidotes for common toxins. Call immediately — timing is critical.",
         },
         {
           q: "What if my pet needs a specialist?",
-          a: "If a case is beyond our capabilities (e.g., specialist surgery, MRI, ventilator support), we stabilise your pet and coordinate transfer to a specialist facility in Nairobi. We share all records and follow up on your pet's progress.",
+          a: "If advanced care is required, we stabilise and coordinate transfer to specialist facilities in Nairobi, sharing all records and following up.",
         },
       ]}
       related={[
@@ -143,9 +143,9 @@ export default function EmergencyPage() {
           icon: FaFlask,
         },
         {
-          name: "House & Farm Visits",
+          name: "House Visits",
           href: "/our-services/housecalls-service",
-          description: "Emergency farm calls",
+          description: "Emergency home visits for pets",
           icon: FaTruck,
         },
       ]}

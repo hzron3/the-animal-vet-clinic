@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { ComponentType, CSSProperties } from "react";
 import {
   FaPaw,
   FaClock,
@@ -11,7 +12,7 @@ import {
   FaFacebookF,
   FaTwitter,
   FaWhatsapp,
-  FaLink,
+  FaTag,
 } from "react-icons/fa";
 import {
   BLOG_POSTS,
@@ -34,7 +35,6 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-
   if (!post) return { title: "Post Not Found" };
   return {
     title: `${post.title} — The Animal Doctor Blog`,
@@ -71,13 +71,13 @@ function AuthorAvatar({
 /* ─── Content renderer ─── */
 function ArticleContent({ content }: { content: string[] }) {
   return (
-    <div className="prose-custom">
+    <div className="space-y-0">
       {content.map((block, i) => {
         if (block.startsWith("## ")) {
           return (
             <h2
               key={i}
-              className="mb-3 mt-10 text-xl font-bold tracking-tight first:mt-0 sm:text-2xl"
+              className="mb-4 mt-10 text-xl font-bold tracking-tight first:mt-0 sm:text-2xl"
               style={{ color: C.navy }}
             >
               {block.replace("## ", "")}
@@ -85,7 +85,7 @@ function ArticleContent({ content }: { content: string[] }) {
           );
         }
         return (
-          <p key={i} className="mb-4 text-[15px] leading-relaxed text-gray-600">
+          <p key={i} className="mb-5 text-[15.5px] leading-[1.8] text-gray-600">
             {block}
           </p>
         );
@@ -100,7 +100,7 @@ function RelatedCard({ post }: { post: BlogPost }) {
   return (
     <Link
       href={`/our-blog/${post.slug}`}
-      className="group flex flex-col overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-all duration-300 hover:shadow-lg"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg"
     >
       <div
         className="relative aspect-[16/10] overflow-hidden"
@@ -113,7 +113,10 @@ function RelatedCard({ post }: { post: BlogPost }) {
           sizes="33vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
-        <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full bg-black/40 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+        <span
+          className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm"
+          style={{ backgroundColor: "rgba(0,0,0,0.45)" }}
+        >
           <Icon className="h-3 w-3" />
           {post.categoryLabel}
         </span>
@@ -129,13 +132,174 @@ function RelatedCard({ post }: { post: BlogPost }) {
           {post.title}
         </h3>
         <span
-          className="mt-auto pt-3 text-xs font-semibold"
+          className="mt-auto pt-3 text-xs font-semibold transition-colors group-hover:underline"
           style={{ color: C.green }}
         >
-          Read →
+          Read article →
         </span>
       </div>
     </Link>
+  );
+}
+
+/* ─── Sidebar: recent posts ─── */
+function SidebarRecentPosts({ currentSlug }: { currentSlug: string }) {
+  const recent = BLOG_POSTS.filter((p) => p.slug !== currentSlug).slice(0, 5);
+  return (
+    <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+      <h3
+        className="mb-4 text-xs font-bold uppercase tracking-widest"
+        style={{ color: C.green }}
+      >
+        Recent Articles
+      </h3>
+      <ul className="space-y-4">
+        {recent.map((p) => {
+          const Icon = p.categoryIcon;
+          return (
+            <li key={p.slug}>
+              <Link
+                href={`/our-blog/${p.slug}`}
+                className="group flex items-start gap-3"
+              >
+                <div
+                  className="relative mt-0.5 h-14 w-14 shrink-0 overflow-hidden rounded-lg"
+                  style={{ backgroundColor: C.cream }}
+                >
+                  <Image
+                    src={p.coverImage}
+                    alt={p.title}
+                    fill
+                    sizes="56px"
+                    className="object-cover transition-transform duration-300 group-hover:scale-110"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <p
+                    className="line-clamp-2 text-xs font-semibold leading-snug transition-colors group-hover:underline"
+                    style={{ color: C.navy }}
+                  >
+                    {p.title}
+                  </p>
+                  <p className="mt-1 flex items-center gap-1 text-[10px] text-gray-400">
+                    <Icon className="h-2.5 w-2.5" />
+                    {p.categoryLabel}
+                  </p>
+                </div>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+/* ─── Sidebar: categories ─── */
+function SidebarCategories() {
+  const cats = [
+    ...new Map(
+      BLOG_POSTS.map((p) => [
+        p.category,
+        {
+          key: p.category,
+          label: p.categoryLabel,
+          icon: p.categoryIcon as ComponentType<{
+            className?: string;
+            style?: CSSProperties;
+          }>,
+        },
+      ]),
+    ).values(),
+  ];
+  return (
+    <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+      <h3
+        className="mb-4 text-xs font-bold uppercase tracking-widest"
+        style={{ color: C.green }}
+      >
+        Categories
+      </h3>
+      <ul className="space-y-1">
+        {cats.map(({ key, label, icon: Icon }) => {
+          const count = BLOG_POSTS.filter((p) => p.category === key).length;
+          return (
+            <li key={key}>
+              <Link
+                href={`/our-blog?category=${key}`}
+                className="group flex items-center justify-between rounded-lg px-3 py-2 transition-colors hover:bg-gray-50"
+              >
+                <span className="flex items-center gap-2 text-sm text-gray-600 group-hover:text-gray-900">
+                  <Icon className="h-3.5 w-3.5" style={{ color: C.green }} />
+                  {label}
+                </span>
+                <span
+                  className="rounded-full px-2 py-0.5 text-xs font-semibold"
+                  style={{ backgroundColor: C.cream, color: C.greenDark }}
+                >
+                  {count}
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+/* ─── Sidebar: share ─── */
+function SidebarShare({
+  title,
+  shareUrl,
+}: {
+  title: string;
+  shareUrl: string;
+}) {
+  const links = [
+    {
+      icon: FaWhatsapp,
+      label: "WhatsApp",
+      color: "#25D366",
+      href: `https://wa.me/?text=${encodeURIComponent(title + " " + shareUrl)}`,
+    },
+    {
+      icon: FaTwitter,
+      label: "Twitter / X",
+      color: "#1DA1F2",
+      href: `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(shareUrl)}`,
+    },
+    {
+      icon: FaFacebookF,
+      label: "Facebook",
+      color: "#1877F2",
+      href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`,
+    },
+  ];
+  return (
+    <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+      <h3
+        className="mb-4 text-xs font-bold uppercase tracking-widest"
+        style={{ color: C.green }}
+      >
+        Share This Article
+      </h3>
+      <div className="flex flex-col gap-2">
+        {links.map((s) => (
+          <Link
+            key={s.label}
+            href={s.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 rounded-xl border border-gray-100 px-4 py-2.5 text-sm font-medium text-gray-700 transition-all hover:shadow-sm"
+            style={{ backgroundColor: s.color + "10" }}
+          >
+            <s.icon className="h-4 w-4" style={{ color: s.color }} />
+            {s.label}
+          </Link>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -147,13 +311,11 @@ export default async function BlogPostPage({
 }) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
-
   if (!post) notFound();
 
-  const related = getRelatedPosts((await params).slug, 3);
+  const related = getRelatedPosts(slug, 3);
   const Icon = post.categoryIcon;
 
-  // Prev / Next navigation
   const currentIndex = BLOG_POSTS.findIndex((p) => p.slug === post.slug);
   const prevPost = currentIndex > 0 ? BLOG_POSTS[currentIndex - 1] : null;
   const nextPost =
@@ -162,274 +324,219 @@ export default async function BlogPostPage({
   const shareUrl = `https://theanimaldoctor.co.ke/our-blog/${post.slug}`;
 
   return (
-    <main>
-      {/* ── Hero ── */}
-      <section className="relative overflow-hidden px-6 pt-20 pb-0 lg:px-8 lg:pt-28">
+    <main className="bg-white">
+      {/* ── Hero cover image with title overlay ── */}
+      <section className="relative h-[55vh] min-h-[400px] w-full overflow-hidden md:h-[65vh]">
+        {/* Cover photo */}
+        <Image
+          src={post.coverImage}
+          alt={post.title}
+          fill
+          sizes="100vw"
+          className="object-cover"
+          priority
+        />
+
+        {/* Gradient overlay — dark at bottom, transparent at top */}
         <div
-          className="pointer-events-none absolute inset-0 -z-10"
+          className="absolute inset-0"
           style={{
-            background: `linear-gradient(170deg, ${C.cream} 0%, white 40%)`,
+            background:
+              "linear-gradient(to bottom, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0.25) 40%, rgba(0,0,0,0.78) 100%)",
           }}
         />
 
-        <div className="mx-auto max-w-4xl">
-          {/* Breadcrumb */}
-          <nav className="mb-6 text-sm text-gray-400">
-            <Link href="/" className="transition-colors hover:text-gray-600">
-              Home
-            </Link>
-            <span className="mx-2">/</span>
-            <Link
-              href="/our-blog"
-              className="transition-colors hover:text-gray-600"
-            >
-              Blog
-            </Link>
-            <span className="mx-2">/</span>
-            <span className="text-gray-500 line-clamp-1">{post.title}</span>
-          </nav>
+        {/* Content anchored to bottom of hero */}
+        <div className="absolute inset-x-0 bottom-0 px-6 pb-10 lg:px-8">
+          <div className="mx-auto max-w-7xl">
+            {/* Breadcrumb */}
+            <nav className="mb-4 flex items-center gap-1.5 text-xs text-white/60">
+              <Link href="/" className="transition-colors hover:text-white">
+                Home
+              </Link>
+              <span>/</span>
+              <Link
+                href="/our-blog"
+                className="transition-colors hover:text-white"
+              >
+                Blog
+              </Link>
+              <span>/</span>
+              <span className="line-clamp-1 text-white/80">{post.title}</span>
+            </nav>
 
-          {/* Category + meta */}
-          <div className="flex flex-wrap items-center gap-3">
-            <span
-              className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
-              style={{ backgroundColor: C.cream, color: C.green }}
-            >
-              <Icon className="h-3 w-3" />
-              {post.categoryLabel}
-            </span>
-            <span className="flex items-center gap-1 text-xs text-gray-400">
-              <FaCalendarAlt className="h-3 w-3" />
-              {post.publishedAt}
-            </span>
-            <span className="flex items-center gap-1 text-xs text-gray-400">
-              <FaClock className="h-3 w-3" />
-              {post.readTime}
-            </span>
-          </div>
+            {/* Category badge + meta row */}
+            <div className="mb-3 flex flex-wrap items-center gap-2.5">
+              <span
+                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm"
+                style={{ backgroundColor: C.green + "cc" }}
+              >
+                <Icon className="h-3 w-3" />
+                {post.categoryLabel}
+              </span>
+              <span className="flex items-center gap-1 text-xs text-white/70">
+                <FaCalendarAlt className="h-2.5 w-2.5" />
+                {post.publishedAt}
+              </span>
+              <span className="flex items-center gap-1 text-xs text-white/70">
+                <FaClock className="h-2.5 w-2.5" />
+                {post.readTime}
+              </span>
+            </div>
 
-          {/* Title */}
-          <h1
-            className="mt-4 text-3xl font-bold tracking-tighter sm:text-4xl lg:text-5xl"
-            style={{ color: C.navy }}
-          >
-            {post.title}
-          </h1>
+            {/* Title */}
+            <h1 className="max-w-3xl text-2xl font-bold leading-tight tracking-tight text-white drop-shadow sm:text-3xl lg:text-4xl xl:text-5xl">
+              {post.title}
+            </h1>
 
-          {/* Excerpt */}
-          <p className="mt-4 text-lg text-gray-500">{post.excerpt}</p>
-
-          {/* Author */}
-          <div className="mt-6 flex items-center gap-3">
-            <AuthorAvatar name={post.author.name} className="h-11 w-11" />
-            <div>
-              <p className="text-sm font-semibold" style={{ color: C.navy }}>
-                {post.author.name}
-              </p>
-              <p className="text-xs text-gray-400">{post.author.role}</p>
+            {/* Author row */}
+            <div className="mt-4 flex items-center gap-3">
+              <AuthorAvatar
+                name={post.author.name}
+                className="h-9 w-9 ring-2 ring-white/30"
+              />
+              <div>
+                <p className="text-sm font-semibold text-white">
+                  {post.author.name}
+                </p>
+                <p className="text-xs text-white/60">{post.author.role}</p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Cover image ── */}
-      <section className="px-6 pt-10 lg:px-8">
-        <div className="mx-auto max-w-4xl">
-          <div
-            className="relative aspect-[2/1] overflow-hidden rounded-2xl shadow-xl"
-            style={{ backgroundColor: C.cream }}
-          >
-            <Image
-              src={post.coverImage}
-              alt={post.title}
-              fill
-              sizes="(max-width: 1024px) 100vw, 900px"
-              className="object-cover"
-              priority
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* ── Article body ── */}
+      {/* ── Body: article + sidebar ── */}
       <section className="px-6 py-12 lg:px-8">
-        <div className="mx-auto grid max-w-4xl grid-cols-1 gap-12 lg:grid-cols-[1fr_12rem]">
-          {/* Content */}
-          <article>
-            <ArticleContent content={post.content} />
-
-            {/* Tags */}
-            <div className="mt-10 flex flex-wrap gap-2 border-t border-gray-100 pt-8">
-              {post.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border px-3 py-1 text-xs font-medium"
-                  style={{ borderColor: C.beige, color: C.greenDark }}
-                >
-                  #{tag}
-                </span>
-              ))}
-            </div>
-          </article>
-
-          {/* Sidebar — share + sticky */}
-          <aside className="hidden lg:block">
-            <div className="sticky top-24 space-y-4">
-              <p className="text-xs font-semibold uppercase tracking-widest text-gray-400">
-                Share
-              </p>
-              {[
-                {
-                  icon: FaWhatsapp,
-                  href: `https://wa.me/?text=${encodeURIComponent(post.title + " " + shareUrl)}`,
-                  label: "WhatsApp",
-                },
-                {
-                  icon: FaTwitter,
-                  href: `https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(shareUrl)}`,
-                  label: "Twitter",
-                },
-                {
-                  icon: FaFacebookF,
-                  href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`,
-                  label: "Facebook",
-                },
-              ].map((s) => (
-                <Link
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-500 transition-all duration-200 hover:text-white"
-                  //   onMouseEnter={(e) => {
-                  //     e.currentTarget.style.backgroundColor = C.green;
-                  //     e.currentTarget.style.borderColor = C.green;
-                  //   }}
-                  //   onMouseLeave={(e) => {
-                  //     e.currentTarget.style.backgroundColor = "";
-                  //     e.currentTarget.style.borderColor = "";
-                  //   }}
-                  title={`Share on ${s.label}`}
-                >
-                  <s.icon className="h-4 w-4" />
-                </Link>
-              ))}
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      {/* ── Mobile share bar ── */}
-      <section className="px-6 pb-8 lg:hidden lg:px-8">
-        <div
-          className="mx-auto flex max-w-4xl items-center gap-3 rounded-xl px-5 py-3"
-          style={{ backgroundColor: C.cream }}
-        >
-          <span className="text-xs font-semibold text-gray-500">Share:</span>
-          {[
-            {
-              icon: FaWhatsapp,
-              href: `https://wa.me/?text=${encodeURIComponent(post.title + " " + shareUrl)}`,
-            },
-            {
-              icon: FaTwitter,
-              href: `https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(shareUrl)}`,
-            },
-            {
-              icon: FaFacebookF,
-              href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`,
-            },
-          ].map((s, i) => (
-            <Link
-              key={i}
-              href={s.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex h-8 w-8 items-center justify-center rounded-lg text-gray-500 transition-colors hover:text-gray-800"
-              style={{ backgroundColor: "white" }}
-            >
-              <s.icon className="h-3.5 w-3.5" />
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* ── Author card ── */}
-      <section className="px-6 pb-12 lg:px-8">
-        <div className="mx-auto max-w-4xl">
-          <div className="flex items-start gap-4 rounded-2xl border border-gray-100 bg-white p-6 shadow-sm">
-            <AuthorAvatar
-              name={post.author.name}
-              className="h-14 w-14 shrink-0"
-            />
+        <div className="mx-auto max-w-7xl">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_320px]">
+            {/* ── Left: article ── */}
             <div>
-              <p className="text-xs font-semibold uppercase tracking-widest text-gray-400">
-                Written by
+              {/* Excerpt lead */}
+              <p
+                className="mb-8 border-l-4 pl-5 text-base font-medium italic text-gray-500 sm:text-lg"
+                style={{ borderColor: C.beige }}
+              >
+                {post.excerpt}
               </p>
-              <p className="mt-1 text-base font-bold" style={{ color: C.navy }}>
-                {post.author.name}
-              </p>
-              <p className="text-sm text-gray-500">
-                {post.author.role} at The Animal Doctor Vet Clinic, Nairobi.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* ── Prev / Next ── */}
-      <section className="px-6 pb-12 lg:px-8">
-        <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2">
-          {prevPost ? (
-            <Link
-              href={`/our-blog/${prevPost.slug}`}
-              className="group flex items-center gap-3 rounded-xl border border-gray-100 bg-white p-5 shadow-sm transition-all hover:shadow-md"
-              //   onMouseEnter={(e) =>
-              //     (e.currentTarget.style.backgroundColor = C.cream)
-              //   }
-              //   onMouseLeave={(e) =>
-              //     (e.currentTarget.style.backgroundColor = "white")
-              //   }
-            >
-              <FaArrowLeft className="h-3.5 w-3.5 shrink-0 text-gray-400 transition-transform group-hover:-translate-x-0.5" />
-              <div className="min-w-0">
-                <p className="text-xs text-gray-400">Previous</p>
-                <p
-                  className="mt-0.5 truncate text-sm font-semibold"
-                  style={{ color: C.navy }}
-                >
-                  {prevPost.title}
-                </p>
+              <ArticleContent content={post.content} />
+
+              {/* Tags */}
+              <div className="mt-10 flex flex-wrap gap-2 border-t border-gray-100 pt-8">
+                <span className="mr-1 flex items-center gap-1 text-xs text-gray-400">
+                  <FaTag className="h-3 w-3" /> Tags:
+                </span>
+                {post.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border px-3 py-1 text-xs font-medium transition-colors hover:bg-gray-50"
+                    style={{ borderColor: C.beige, color: C.greenDark }}
+                  >
+                    #{tag}
+                  </span>
+                ))}
               </div>
-            </Link>
-          ) : (
-            <div />
-          )}
-          {nextPost ? (
-            <Link
-              href={`/our-blog/${nextPost.slug}`}
-              className="group flex items-center justify-end gap-3 rounded-xl border border-gray-100 bg-white p-5 text-right shadow-sm transition-all hover:shadow-md"
-              //   onMouseEnter={(e) =>
-              //     (e.currentTarget.style.backgroundColor = C.cream)
-              //   }
-              //   onMouseLeave={(e) =>
-              //     (e.currentTarget.style.backgroundColor = "white")
-              //   }
-            >
-              <div className="min-w-0">
-                <p className="text-xs text-gray-400">Next</p>
-                <p
-                  className="mt-0.5 truncate text-sm font-semibold"
-                  style={{ color: C.navy }}
-                >
-                  {nextPost.title}
-                </p>
+
+              {/* Author card */}
+              <div
+                className="mt-10 flex items-start gap-4 rounded-2xl p-6"
+                style={{ backgroundColor: C.cream + "70" }}
+              >
+                <AuthorAvatar
+                  name={post.author.name}
+                  className="h-14 w-14 shrink-0"
+                />
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-widest text-gray-400">
+                    Written by
+                  </p>
+                  <p
+                    className="mt-1 text-base font-bold"
+                    style={{ color: C.navy }}
+                  >
+                    {post.author.name}
+                  </p>
+                  <p className="mt-0.5 text-sm text-gray-500">
+                    {post.author.role} at The Animal Doctor Vet Clinic, Nairobi.
+                  </p>
+                </div>
               </div>
-              <FaArrowRight className="h-3.5 w-3.5 shrink-0 text-gray-400 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-          ) : (
-            <div />
-          )}
+
+              {/* Prev / Next */}
+              <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {prevPost ? (
+                  <Link
+                    href={`/our-blog/${prevPost.slug}`}
+                    className="group flex items-center gap-3 rounded-xl border border-gray-100 bg-white p-5 shadow-sm transition-all hover:shadow-md"
+                  >
+                    <FaArrowLeft className="h-3.5 w-3.5 shrink-0 text-gray-400 transition-transform group-hover:-translate-x-0.5" />
+                    <div className="min-w-0">
+                      <p className="text-xs text-gray-400">Previous</p>
+                      <p
+                        className="mt-0.5 line-clamp-2 text-sm font-semibold"
+                        style={{ color: C.navy }}
+                      >
+                        {prevPost.title}
+                      </p>
+                    </div>
+                  </Link>
+                ) : (
+                  <div />
+                )}
+                {nextPost ? (
+                  <Link
+                    href={`/our-blog/${nextPost.slug}`}
+                    className="group flex items-center justify-end gap-3 rounded-xl border border-gray-100 bg-white p-5 text-right shadow-sm transition-all hover:shadow-md"
+                  >
+                    <div className="min-w-0">
+                      <p className="text-xs text-gray-400">Next</p>
+                      <p
+                        className="mt-0.5 line-clamp-2 text-sm font-semibold"
+                        style={{ color: C.navy }}
+                      >
+                        {nextPost.title}
+                      </p>
+                    </div>
+                    <FaArrowRight className="h-3.5 w-3.5 shrink-0 text-gray-400 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                ) : (
+                  <div />
+                )}
+              </div>
+            </div>
+
+            {/* ── Right: sidebar ── */}
+            <aside className="space-y-6 lg:block">
+              <div className="sticky top-24 space-y-6">
+                <SidebarShare title={post.title} shareUrl={shareUrl} />
+                <SidebarRecentPosts currentSlug={post.slug} />
+                <SidebarCategories />
+
+                {/* CTA card */}
+                <div
+                  className="rounded-2xl p-6 text-center"
+                  style={{ backgroundColor: C.green }}
+                >
+                  <FaPaw className="mx-auto mb-3 h-8 w-8 text-white/70" />
+                  <h4 className="text-base font-bold text-white">
+                    Concerned about your pet?
+                  </h4>
+                  <p className="mt-1.5 text-xs leading-relaxed text-white/70">
+                    Our vets are ready to help. Book an appointment today.
+                  </p>
+                  <Link
+                    href="/book-appointment"
+                    className="mt-4 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-bold transition-opacity hover:opacity-90"
+                    style={{ color: C.green }}
+                  >
+                    <FaCalendarAlt className="h-3 w-3" />
+                    Book Appointment
+                  </Link>
+                </div>
+              </div>
+            </aside>
+          </div>
         </div>
       </section>
 
@@ -437,16 +544,25 @@ export default async function BlogPostPage({
       {related.length > 0 && (
         <section
           className="px-6 py-16 lg:px-8"
-          style={{ backgroundColor: C.cream + "40" }}
+          style={{ backgroundColor: C.cream + "50" }}
         >
-          <div className="mx-auto max-w-4xl">
-            <h2
-              className="text-center text-2xl font-bold tracking-tight sm:text-3xl"
-              style={{ color: C.navy }}
-            >
-              You might also like
-            </h2>
-            <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-8 flex items-end justify-between">
+              <h2
+                className="text-2xl font-bold tracking-tight sm:text-3xl"
+                style={{ color: C.navy }}
+              >
+                You might also like
+              </h2>
+              <Link
+                href="/our-blog"
+                className="hidden text-sm font-semibold transition-colors hover:underline sm:block"
+                style={{ color: C.green }}
+              >
+                All articles →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <RelatedCard key={r.slug} post={r} />
               ))}
@@ -455,12 +571,12 @@ export default async function BlogPostPage({
         </section>
       )}
 
-      {/* ── CTA ── */}
+      {/* ── Bottom CTA ── */}
       <section
         className="px-6 py-16 lg:px-8"
         style={{ backgroundColor: C.cream }}
       >
-        <div className="mx-auto max-w-xl text-center">
+        <div className="mx-auto max-w-2xl text-center">
           <h2
             className="text-2xl font-bold tracking-tight sm:text-3xl"
             style={{ color: C.navy }}

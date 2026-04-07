@@ -18,144 +18,150 @@ export default function VaccinationsPage() {
     <ServicePageLayout
       badge="Protection"
       badgeIcon={FaShieldAlt}
-      title="Vaccinations & Deworming"
-      tagline="Keep the diseases away, not the adventures."
-      heroImage="https://placedog.net/100"
+      title="Vaccinations and Deworming"
+      tagline="Protect your pet and keep adventures safe"
+      heroImage="/gallery/vaccinations-deworming.avif"
       heroImageAlt="Puppy receiving a vaccination at the clinic"
       intro={[
-        "Vaccinations are one of the most effective and affordable ways to protect your pet against serious, often fatal diseases. A single vaccine can prevent conditions that cost tens of thousands of shillings to treat — if they're treatable at all.",
-        "We administer core vaccines for dogs — distemper, parvovirus, canine hepatitis, and rabies — and for cats — feline panleukopenia, calicivirus, herpesvirus, and rabies. Beyond the core set, we assess your pet's lifestyle, environment, and travel habits to recommend additional lifestyle vaccines like kennel cough (Bordetella), leptospirosis, and feline leukaemia (FeLV).",
-        "Deworming is equally critical. Intestinal parasites — roundworms, hookworms, tapeworms, and whipworms — are common in Kenya's warm climate and can cause weight loss, anaemia, diarrhoea, and in severe cases, life-threatening bowel obstruction. Some parasites are also zoonotic, meaning they can spread to humans, especially children.",
-        "We build a personalised vaccination and parasite-prevention calendar for every patient — from first puppy or kitten shots through to annual adult boosters — and send you SMS reminders so nothing falls through the cracks.",
+        "Vaccinations are one of the most effective ways to safeguard your pet against serious, sometimes fatal diseases. A timely vaccine can prevent illnesses that would be difficult or costly to treat.",
+        "For dogs we provide protection against distemper, parvovirus, hepatitis, and rabies. For cats we cover panleukopenia, calicivirus, herpesvirus, and rabies. We also assess your pet's lifestyle and exposure risks to recommend additional vaccines such as kennel cough, leptospirosis, and feline leukemia.",
+        "Deworming is equally important. Intestinal parasites such as roundworms, hookworms, tapeworms, and whipworms are common in Kenya and can cause weight loss, anemia, diarrhea, and in severe cases, intestinal blockages. Some parasites can infect humans, making deworming crucial for the whole household.",
+        "We create a personalized vaccination and parasite prevention plan for every pet, from the first puppy or kitten series to adult boosters, and provide reminders via SMS to ensure every dose is delivered on time.",
       ]}
       highlights={[
         {
           icon: FaSyringe,
-          title: "Full vaccine protocols",
+          title: "Complete vaccine protocols",
           description:
-            "Core and lifestyle vaccines for dogs and cats, following international WSAVA guidelines adapted for Kenya.",
+            "Core and lifestyle vaccines for dogs and cats, following international veterinary guidelines adapted for local conditions.",
         },
         {
           icon: FaChild,
-          title: "Puppy & kitten starter series",
+          title: "Puppy and kitten starter series",
           description:
-            "A structured 3–4 dose primary course starting at 6–8 weeks, with clear milestones for each visit.",
+            "A structured 3 to 4 dose series starting at six to eight weeks, with clear milestones for each visit.",
         },
         {
           icon: FaBug,
-          title: "Comprehensive parasite control",
+          title: "Full parasite prevention",
           description:
-            "Deworming plus tick, flea, and mite prevention — tailored to your pet's environment and risk level.",
+            "Deworming and protection against ticks, fleas, and mites, tailored to your pet's environment and lifestyle.",
         },
         {
           icon: FaBell,
-          title: "SMS & WhatsApp reminders",
+          title: "Automated reminders",
           description:
-            "Never miss a booster. Automated reminders land on your phone before every due date.",
+            "Never miss a booster with SMS and WhatsApp notifications sent before each scheduled vaccination.",
         },
         {
           icon: FaCalendarAlt,
-          title: "Convenient scheduling",
+          title: "Quick and convenient appointments",
           description:
-            "Vaccine visits are quick — typically 15–20 minutes — and can be combined with wellness exams.",
+            "Vaccinations take fifteen to twenty minutes and can be combined with a wellness exam for efficiency.",
         },
         {
           icon: FaPaw,
-          title: "Rabies certification",
+          title: "Official rabies certificates",
           description:
-            "Official rabies vaccination certificates for county licensing, travel, and boarding requirements.",
+            "Certificates issued for licensing, travel, boarding, and legal compliance, giving you peace of mind.",
         },
       ]}
       includes={[
-        "Core vaccinations (DHPP / FVRCP)",
-        "Rabies vaccination & certification",
-        "Lifestyle vaccines (Bordetella, Lepto, FeLV)",
-        "Puppy / kitten primary course (3–4 doses)",
-        "Annual adult booster shots",
-        "Broad-spectrum deworming",
-        "Tick & flea prevention plan",
+        "Core vaccines for dogs and cats",
+        "Rabies vaccination and official certificate",
+        "Lifestyle vaccines such as Bordetella, Leptospirosis, and FeLV",
+        "Primary puppy and kitten vaccination series",
+        "Annual booster shots for adults",
+        "Comprehensive deworming",
+        "Tick and flea prevention plan",
         "Vaccination record card",
         "SMS booster reminders",
-        "Travel health certificates",
+        "Travel health documentation",
       ]}
       process={[
         {
           step: 1,
           title: "Initial assessment",
           description:
-            "We review your pet's age, history, lifestyle, and any previous vaccinations.",
+            "We review your pet's age, history, previous vaccinations, and risk factors to determine the best protection plan.",
         },
         {
           step: 2,
-          title: "Custom schedule",
+          title: "Custom vaccination schedule",
           description:
-            "A personalised vaccination calendar is created covering the full first year and beyond.",
+            "A personalized calendar is created for the full primary course and annual boosters, ensuring timely protection.",
         },
         {
           step: 3,
-          title: "Administer & record",
+          title: "Administration and recording",
           description:
-            "Vaccines are given, deworming administered, and everything is logged in your pet's file.",
+            "Vaccines and deworming are administered, recorded, and the pet's vaccination card updated.",
         },
         {
           step: 4,
-          title: "Reminders & follow-up",
+          title: "Reminders and follow-up",
           description:
-            "Automated reminders notify you before each booster is due. No more missed dates.",
+            "Automated SMS notifications keep you informed before each booster, making it simple to stay on schedule.",
         },
       ]}
-      pricingNote="Individual vaccines from KSh 800. Puppy/kitten starter packages from KSh 3,500 (includes first 3 visits). Deworming from KSh 500."
+      pricingNote="Individual vaccines from KSh 800. Puppy and kitten starter packages from KSh 3,500 including the first three visits. Deworming from KSh 500."
       gallery={[
         {
-          src: "https://placedog.net/101",
+          src: "/gallery/vaccinations-deworming-1.jpg",
           alt: "Kitten receiving first vaccine",
         },
-        { src: "https://placedog.net/102", alt: "Dog vaccination card" },
-        { src: "https://placedog.net/103", alt: "Puppy starter package visit" },
         {
-          src: "https://placedog.net/104",
+          src: "/gallery/vaccinations-deworming-2.jpg",
+          alt: "Dog vaccination card",
+        },
+        {
+          src: "/gallery/vaccinations-deworming-3.jpg",
+          alt: "Puppy starter package visit",
+        },
+        {
+          src: "/gallery/vaccinations-deworming-4.jpg",
           alt: "Flea and tick prevention products",
         },
       ]}
       faqs={[
         {
           q: "When should my puppy or kitten start vaccinations?",
-          a: "The primary vaccination course typically starts at 6–8 weeks of age, with boosters at 3–4 week intervals until 16 weeks. Rabies is given at 12 weeks or older.",
+          a: "The primary course begins at six to eight weeks, with follow-up doses every three to four weeks until sixteen weeks. Rabies vaccination is given at twelve weeks or older.",
         },
         {
-          q: "Are there any side effects?",
-          a: "Mild lethargy or slight swelling at the injection site for 24–48 hours is normal. Serious reactions are very rare. We monitor your pet for 15 minutes after every injection.",
+          q: "Are there any side effects from vaccines?",
+          a: "Mild lethargy or slight swelling at the injection site for a day or two is common. Serious reactions are rare. Pets are monitored for fifteen minutes after vaccination.",
         },
         {
-          q: "My adult dog has never been vaccinated — is it too late?",
-          a: "Not at all. Adult dogs can start a primary vaccination course at any age. We'll design a catch-up schedule that gets them fully protected as quickly as safely possible.",
+          q: "My adult dog has never been vaccinated. Can we start now?",
+          a: "Yes. Adult pets can start a primary vaccination series at any age. We create a catch-up schedule to bring them fully up to date safely.",
         },
         {
-          q: "How often does my pet need boosters?",
-          a: "Core vaccines are typically boosted annually or every three years depending on the product. We follow the latest WSAVA guidelines for Kenya. Deworming is recommended every 3 months for most pets.",
+          q: "How often are boosters needed?",
+          a: "Core vaccines are typically boosted annually or every three years depending on the vaccine. Deworming is recommended every three months for most pets.",
         },
         {
           q: "Do you provide vaccination certificates for travel?",
-          a: "Yes. We issue official rabies certificates and can prepare the health documentation needed for domestic or international pet travel.",
+          a: "Yes. We issue official rabies certificates and can prepare all required documentation for domestic or international travel.",
         },
       ]}
       related={[
         {
           name: "Wellness Exams",
           href: "/our-services/wellness-service",
-          description: "Combine vaccines with a full check-up",
+          description: "Combine vaccines with a full health check",
           icon: FaHeart,
         },
         {
-          name: "Spay, Neuter & Surgery",
+          name: "Spay Neuter and Surgery",
           href: "/our-services/surgery-service",
-          description: "Pre-surgical health screening",
+          description: "Health screening before procedures",
           icon: FaCut,
         },
         {
-          name: "House & Farm Visits",
+          name: "House and Farm Visits",
           href: "/our-services/housecalls-service",
-          description: "Vaccines delivered to your door",
+          description: "Vaccines delivered to your home",
           icon: FaTruck,
         },
       ]}

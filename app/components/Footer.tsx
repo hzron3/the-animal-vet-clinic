@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   FaPaw,
@@ -30,28 +31,28 @@ const Footer = () => {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3">
-              <div
-                className="flex h-10 w-10 items-center justify-center rounded-full"
-                style={{ backgroundColor: C.green }}
-              >
-                <FaPaw className="h-4 w-4 text-white" />
-              </div>
-              <div className="leading-tight">
-                <p className="text-sm font-bold text-white">
-                  The Animal Doctor
-                </p>
-                <p className="text-xs" style={{ color: C.beige }}>
-                  Vet Clinic
-                </p>
-              </div>
-            </div>
+            {/* Logo */}
+            <Link href="/" className="flex items-center gap-x-3 group">
+              <Image
+                src="/animal-doctor-logo.png"
+                alt="The Animal Doctor Vet Clinic"
+                width={44}
+                height={44}
+                className="h-11 w-11 rounded-full ring-2 transition-all duration-200"
+                style={{ ringColor: C.beige } as unknown as React.CSSProperties}
+              />
+              <span className="hidden sm:block text-[15px] font-bold text-gray-100 leading-tight">
+                The Animal
+                <br />
+                <span style={{ color: C.beigeLt }}>Doctor Vet Clinic</span>
+              </span>
+            </Link>
             <p
               className="mt-4 text-sm leading-relaxed"
               style={{ color: C.beigeLt }}
             >
-              Compassionate veterinary care for pets and livestock across
-              Nairobi and Central Kenya.
+              Providing compassionate, professional veterinary care for pets in
+              South B and nearby communities.
             </p>
             <div className="mt-5 flex gap-2.5">
               {[
@@ -78,7 +79,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="flex h-8 w-8 items-center justify-center rounded-full transition-colors duration-200"
+                  className="flex h-8 w-8 items-center justify-center rounded-xl transition-colors duration-200"
                   style={{ backgroundColor: C.greenDark, color: C.beigeLt }}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.backgroundColor = C.green;
@@ -109,7 +110,7 @@ const Footer = () => {
                 { name: "Services", href: "/our-services" },
                 { name: "Gallery", href: "/our-gallery" },
                 { name: "Blog", href: "/our-blog" },
-                { name: "Contact", href: "/contact-us" },
+                { name: "Contact Us", href: "/contact-us" },
               ].map((link) => (
                 <li key={link.name}>
                   <Link
@@ -187,7 +188,7 @@ const Footer = () => {
                   style={{ color: C.beige }}
                 />
                 <span className="text-sm" style={{ color: C.beigeLt }}>
-                  Westlands, Nairobi
+                  South B, Nairobi
                 </span>
               </li>
               <li className="flex items-center gap-3">
@@ -229,7 +230,7 @@ const Footer = () => {
             <div className="mt-6">
               <Link
                 href="/book-appointment"
-                className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-opacity hover:opacity-90"
                 style={{ backgroundColor: C.beige, color: C.greenDeep }}
               >
                 Book Appointment

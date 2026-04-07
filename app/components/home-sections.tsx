@@ -47,27 +47,27 @@ const C = {
 const SLIDES = [
   {
     image: "/hero/hero-1.jpg",
-    title: "We Treat Your Pets Like Our Own",
+    title: "Compassionate Care for Your Pets",
     subtitle:
-      "Compassionate veterinary care for dogs, cats, and all companion animals across Nairobi.",
+      "At The Animal Doctor Vet Clinic, we provide trusted, gentle care for dogs, cats, and companion animals in Nairobi.",
     cta: "Book an Appointment",
     ctaHref: "/book-appointment",
   },
   {
     image: "/hero/hero-2.jpg",
-    title: "24/7 Emergency Care When It Matters Most",
+    title: "Professional Veterinary Services You Can Trust",
     subtitle:
-      "Our on-call team is ready around the clock for critical and life-threatening cases.",
-    cta: "Call Emergency Line",
-    ctaHref: "tel:+254700000000",
+      "From routine checkups and vaccinations to diagnostics and treatment — your pet’s health is our priority.",
+    cta: "View Our Services",
+    ctaHref: "/services",
   },
   {
     image: "/hero/hero-3.jpg",
-    title: "Farm & Livestock Visits Across Central Kenya",
+    title: "Dedicated to Healthy, Happy Pets",
     subtitle:
-      "Mobile veterinary services for dairy cattle, goats, sheep, and poultry — right at your farm.",
-    cta: "Schedule a Farm Visit",
-    ctaHref: "/book-appointment",
+      "Our experienced team is here to support your pet at every stage of life with personalized, compassionate care.",
+    cta: "Contact Our Clinic",
+    ctaHref: "/contact",
   },
 ];
 
@@ -113,7 +113,7 @@ function HeroSection() {
       <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-6 lg:px-8">
         <div className="max-w-xl">
           <span
-            className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-white"
+            className="inline-flex items-center gap-2 rounded-xl px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-white"
             style={{ backgroundColor: C.green }}
           >
             <FaPaw className="h-3 w-3" />
@@ -126,7 +126,7 @@ function HeroSection() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href={slide.ctaHref}
-              className="inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-opacity hover:opacity-90"
+              className="inline-flex items-center gap-2 rounded-xl px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-opacity hover:opacity-90"
               style={{ backgroundColor: C.green }}
             >
               {slide.cta}
@@ -134,7 +134,7 @@ function HeroSection() {
             </Link>
             <Link
               href="https://wa.me/254700000000"
-              className="inline-flex items-center gap-2 rounded-full border border-white/30 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/30 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/10"
             >
               <FaWhatsapp className="h-4 w-4" />
               WhatsApp Us
@@ -146,13 +146,13 @@ function HeroSection() {
       {/* Navigation arrows */}
       <button
         onClick={prev}
-        className="absolute left-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+        className="absolute left-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
       >
         <FaChevronLeft className="h-4 w-4" />
       </button>
       <button
         onClick={next}
-        className="absolute right-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+        className="absolute right-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
       >
         <FaChevronRight className="h-4 w-4" />
       </button>
@@ -163,7 +163,7 @@ function HeroSection() {
           <button
             key={i}
             onClick={() => setCurrent(i)}
-            className={`h-2.5 rounded-full transition-all duration-300 ${i === current ? "w-8" : "w-2.5 bg-white/40"}`}
+            className={`h-2.5 rounded-xl transition-all duration-300 ${i === current ? "w-8" : "w-2.5 bg-white/40"}`}
             style={i === current ? { backgroundColor: C.beige } : undefined}
           />
         ))}
@@ -234,7 +234,7 @@ function FeaturedServicesSection() {
               onMouseLeave={(e) => (e.currentTarget.style.borderColor = "")}
             >
               <div
-                className="mx-auto flex h-16 w-16 items-center justify-center rounded-full transition-colors duration-300 group-hover:text-white"
+                className="mx-auto flex h-16 w-16 items-center justify-center rounded-xl transition-colors duration-300 group-hover:text-white"
                 style={{ backgroundColor: C.cream, color: C.green }}
                 ref={(el) => {
                   if (!el) return;
@@ -318,29 +318,29 @@ function AboutPreviewSection() {
               className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl"
               style={{ color: C.navy }}
             >
-              Trusted Veterinary Care Rooted in Nairobi
+              Trusted Veterinary Care in South B, Nairobi
             </h2>
             <p className="mt-4 text-sm/6 text-gray-600">
-              The Animal Doctor started in a converted Westlands garage with one
-              table and a conviction that Nairobi deserved a vet clinic that
-              treats every animal — and every owner — with equal respect. Today
-              we serve thousands of clients across Nairobi and Central Kenya.
+              The Animal Doctor Vet Clinic was founded with a simple mission —
+              to provide compassionate, high-quality care for pets in South B
+              and across Nairobi. We are dedicated to treating every pet with
+              kindness, respect, and professional excellence.
             </p>
             <p className="mt-4 text-sm/6 text-gray-600">
-              Our team of 15 qualified professionals delivers compassionate,
-              evidence-based care — from routine wellness exams to complex
-              surgeries and 24/7 emergency response. Every decision we make
-              starts with the same question: what's best for this animal?
+              Our qualified team offers a full range of veterinary services for
+              dogs, cats, and companion animals — from routine checkups and
+              vaccinations to diagnostics and surgical care. Every decision we
+              make is guided by one principle: what’s best for your pet.
             </p>
 
             {/* Checkmarks */}
             <ul className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
               {[
                 "Qualified & licensed vets",
-                "In-house diagnostics lab",
-                "24/7 emergency cover",
-                "Farm & house calls",
-                "Modern surgical suite",
+                "In-house diagnostics",
+                "Pet vaccinations & wellness care",
+                "Surgical & medical treatment",
+                "Modern clinical equipment",
                 "Gentle, low-stress handling",
               ].map((item) => (
                 <li
@@ -358,7 +358,7 @@ function AboutPreviewSection() {
 
             <Link
               href="/about-us"
-              className="mt-8 inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
               style={{ backgroundColor: C.green }}
             >
               Learn more about us
@@ -462,7 +462,7 @@ function WhyChooseUsSection() {
         <div className="mt-10 text-center">
           <Link
             href="/about"
-            className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
+            className="inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
             style={{ backgroundColor: C.green }}
           >
             Discover more
@@ -518,52 +518,48 @@ function StatsSection() {
 
 // SECTION 6 — SPECIAL SERVICES (6 around center image)
 
-// SPECIAL SERVICES — Updated to borrow the exact 2×3 card grid design from the provided image
-// (icon top-left, title, descriptive paragraph per card)
-// Fully consistent with your existing brand palette and other sections
-
 const SPECIAL_SERVICES = [
   {
     icon: FaHeart,
     title: "Wellness Exams",
     description:
-      "Comprehensive annual check-ups, preventive care, and personalized health plans to keep your pets thriving year-round.",
+      "Comprehensive check-ups, preventive care, and personalized health plans to keep your pets healthy at every stage of life.",
     href: "/our-services/wellness-service",
   },
   {
     icon: FaShieldAlt,
     title: "Vaccinations",
     description:
-      "Core and lifestyle vaccinations tailored to your pet’s needs, protecting them from preventable diseases with safe, proven protocols.",
+      "Essential vaccinations tailored to your pet’s lifestyle, protecting against common and preventable diseases.",
     href: "/our-services/vaccinations-service",
   },
   {
     icon: FaCut,
-    title: "Soft Tissue & Orthopedic Surgery",
+    title: "Surgical Care",
     description:
-      "Advanced surgical procedures performed in our modern surgical suite with full anesthesia monitoring and post-op care.",
+      "Safe, professional surgical procedures performed in our fully equipped clinic with careful monitoring and aftercare.",
     href: "/our-services/surgery-service",
   },
   {
     icon: FaTooth,
     title: "Dental Care",
     description:
-      "Professional dental cleanings, extractions, and oral health treatments to prevent pain and disease.",
+      "Routine dental cleanings and treatments to maintain oral health, prevent disease, and keep your pet comfortable.",
     href: "/our-services/dental-service",
   },
   {
     icon: FaFlask,
-    title: "Advanced Diagnostics",
+    title: "Diagnostics",
     description:
-      "In-house laboratory, digital X-ray, ultrasound, and same-day results for accurate and fast diagnosis.",
+      "In-house testing and modern diagnostic tools to quickly and accurately identify your pet’s health needs.",
     href: "/our-services/diagnostics-service",
   },
   {
     icon: FaTruck,
-    title: "House & Farm Calls",
+    title: "Pet Consultations",
     description:
-      "Convenient mobile veterinary services for pets at home or livestock directly on your farm across Nairobi and Central Kenya.",
-    href: "/our-services/housecalls-service",
+      "In-clinic consultations and guidance for pet owners, offering expert advice on nutrition, behavior, and ongoing care.",
+    href: "/our-services/consultation-service",
   },
 ];
 
@@ -633,21 +629,21 @@ function SpecialServicesSection() {
 
 const TESTIMONIALS = [
   {
-    name: "Michael Wainaina",
-    location: "Thika",
-    text: "I drove from Thika with a very sick German Shepherd at 11 pm. Dr. Joseph was already prepping surgery by the time I arrived. My dog is alive because of this team.",
+    name: "Brian Otieno",
+    location: "South B, Nairobi",
+    text: "The team at The Animal Doctor Vet Clinic took amazing care of my dog during his treatment. They explained everything clearly and made sure he was comfortable throughout.",
     rating: 5,
   },
   {
-    name: "Linda Muthoni",
-    location: "Kilimani",
-    text: "My Shih Tzu used to dread grooming, but the team here is so gentle he actually enjoys it now. And they spotted a skin infection during the session.",
+    name: "Grace Wanjiku",
+    location: "South C, Nairobi",
+    text: "I bring my cat here for check-ups and vaccinations, and the service is always excellent. The staff are gentle, professional, and truly care about the animals.",
     rating: 5,
   },
   {
-    name: "James Mwai",
-    location: "Kiambu",
-    text: "Dr. Kevin has been managing our dairy herd for 3 years now. Milk yields are up, disease incidence is down, and the cows are in the best shape they've ever been.",
+    name: "Kevin Mutiso",
+    location: "Lang’ata, Nairobi",
+    text: "Clean facility, friendly staff, and very knowledgeable vets. I felt confident leaving my pet in their hands. Highly recommend for anyone in Nairobi.",
     rating: 5,
   },
 ];
@@ -677,7 +673,7 @@ function TestimonialsSection() {
             </p>
             <Link
               href="/about-us"
-              className="mt-6 inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
+              className="mt-6 inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold text-white shadow-md transition-opacity hover:opacity-90"
               style={{ backgroundColor: C.green }}
             >
               Read more stories
@@ -705,7 +701,7 @@ function TestimonialsSection() {
                 </p>
                 <div className="mt-4 flex items-center gap-3">
                   <div
-                    className="flex h-9 w-9 items-center justify-center rounded-full text-xs font-bold"
+                    className="flex h-9 w-9 items-center justify-center rounded-xl text-xs font-bold"
                     style={{ backgroundColor: C.cream, color: C.greenDark }}
                   >
                     {t.name
@@ -751,73 +747,6 @@ const TEAM = [
     img: "/profile-placeholder.avif",
   },
 ];
-
-function TeamSection() {
-  return (
-    <section
-      className="px-6 py-20 lg:px-8"
-      style={{ backgroundColor: C.cream + "30" }}
-    >
-      <div className="mx-auto max-w-7xl">
-        <div className="text-center">
-          <h2
-            className="text-3xl font-bold tracking-tight sm:text-4xl"
-            style={{ color: C.navy }}
-          >
-            Our Experienced Team
-          </h2>
-          <div className="mx-auto mt-3 flex items-center justify-center gap-2">
-            <span className="h-px w-8" style={{ backgroundColor: C.beige }} />
-            <FaPaw className="h-4 w-4" style={{ color: C.green }} />
-            <span className="h-px w-8" style={{ backgroundColor: C.beige }} />
-          </div>
-          <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-500">
-            Qualified, passionate, and committed to your pet's wellbeing.
-          </p>
-        </div>
-
-        <div className="mt-14 grid grid-cols-1 gap-8 sm:grid-cols-3">
-          {TEAM.map((member) => (
-            <div
-              key={member.name}
-              className="group overflow-hidden rounded-2xl bg-white shadow-sm transition-all duration-300 hover:shadow-xl"
-            >
-              <div
-                className="relative aspect-[3/4] overflow-hidden"
-                style={{ backgroundColor: C.cream }}
-              >
-                <Image
-                  src={member.img}
-                  alt={member.name}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
-              <div className="p-5 text-center">
-                <h3 className="text-base font-bold" style={{ color: C.navy }}>
-                  {member.name}
-                </h3>
-                <p className="mt-1 text-sm" style={{ color: C.green }}>
-                  {member.role}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-10 text-center">
-          <Link
-            href="/about-us#team"
-            className="inline-flex items-center gap-2 text-sm font-semibold"
-            style={{ color: C.green }}
-          >
-            Meet the full team <FaArrowRight className="h-3 w-3" />
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 //  SECTION 9 — REQUEST APPOINTMENT (form + image)
 
@@ -997,7 +926,7 @@ function RecentNewsSection() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <span
-                  className="absolute top-3 left-3 rounded-full px-3 py-1 text-xs font-semibold text-white"
+                  className="absolute top-3 left-3 rounded-xl px-3 py-1 text-xs font-semibold text-white"
                   style={{ backgroundColor: C.green }}
                 >
                   {post.category}
@@ -1028,7 +957,7 @@ function RecentNewsSection() {
         <div className="mt-10 text-center">
           <Link
             href="/our-blog"
-            className="inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold transition-colors hover:bg-white"
+            className="inline-flex items-center gap-2 rounded-xl border px-6 py-3 text-sm font-semibold transition-colors hover:bg-white"
             style={{ borderColor: C.green, color: C.green }}
           >
             View all articles <FaArrowRight className="h-3 w-3" />
@@ -1038,136 +967,6 @@ function RecentNewsSection() {
     </section>
   );
 }
-
-// SECTION 11 — BOTTOM CTA BAR
-
-function BottomCTASection() {
-  return (
-    <section
-      className="relative overflow-hidden px-6 py-20 lg:px-8"
-      style={{ backgroundColor: C.greenDeep }}
-    >
-      {/* Decorative background paws */}
-      <div
-        className="pointer-events-none absolute inset-0 select-none"
-        aria-hidden
-      >
-        {[
-          {
-            size: 180,
-            top: "-10%",
-            left: "-4%",
-            opacity: 0.04,
-            rotate: "-20deg",
-          },
-          {
-            size: 120,
-            top: "60%",
-            left: "38%",
-            opacity: 0.03,
-            rotate: "15deg",
-          },
-          {
-            size: 220,
-            top: "5%",
-            right: "-5%",
-            opacity: 0.04,
-            rotate: "30deg",
-          },
-          {
-            size: 90,
-            bottom: "8%",
-            right: "12%",
-            opacity: 0.05,
-            rotate: "-10deg",
-          },
-        ].map((p, i) => (
-          <FaPaw
-            key={i}
-            style={{
-              position: "absolute",
-              width: p.size,
-              height: p.size,
-              color: C.beige,
-              opacity: p.opacity,
-              top: p.top,
-              left: p.left,
-              right: p.right,
-              bottom: p.bottom,
-              transform: `rotate(${p.rotate})`,
-            }}
-          />
-        ))}
-      </div>
-
-      {/* Subtle top border accent */}
-      <div
-        className="absolute inset-x-0 top-0 h-px"
-        style={{
-          background: `linear-gradient(to right, transparent, ${C.beigeLt}55, transparent)`,
-        }}
-      />
-
-      <div className="relative mx-auto max-w-5xl">
-        {/* Eyebrow */}
-        <p
-          className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.2em]"
-          style={{ color: C.beigeLt, opacity: 0.7 }}
-        >
-          Your pet deserves the best
-        </p>
-
-        {/* Headline */}
-        <h2
-          className="mb-4 text-center text-3xl font-bold leading-tight tracking-tight sm:text-4xl"
-          style={{ color: C.beige }}
-        >
-          Ready to book your pet&apos;s visit?
-        </h2>
-
-        {/* Subtext */}
-        <p
-          className="mx-auto mb-10 max-w-md text-center text-sm leading-relaxed"
-          style={{ color: C.beigeLt }}
-        >
-          Schedule online in seconds, give us a call, or simply walk in —
-          we&apos;re always here for you and your furry family.
-        </p>
-
-        {/* CTAs */}
-        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Link
-            href="/book-appointment"
-            className="group inline-flex items-center gap-2.5 rounded-full px-8 py-3.5 text-sm font-semibold shadow-lg transition-all duration-200 hover:scale-105 hover:shadow-xl active:scale-100"
-            style={{ backgroundColor: C.beige, color: C.greenDeep }}
-          >
-            <FaCalendarAlt className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-rotate-6" />
-            Book an Appointment
-          </Link>
-
-          <Link
-            href="tel:+254700000000"
-            className="group inline-flex items-center gap-2.5 rounded-full border px-8 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:scale-105 hover:bg-white/10 active:scale-100"
-            style={{ borderColor: `${C.beigeLt}50` }}
-          >
-            <FaPhone className="h-3.5 w-3.5 transition-transform duration-200 group-hover:rotate-12" />
-            Call Us
-          </Link>
-        </div>
-
-        {/* Trust micro-copy */}
-        <p
-          className="mt-8 text-center text-xs"
-          style={{ color: C.beigeLt, opacity: 0.5 }}
-        >
-          No signup needed &middot; Walk-ins welcome &middot; Open 7 days a week
-        </p>
-      </div>
-    </section>
-  );
-}
-
-export default BottomCTASection;
 
 // EXPORT — HOME PAGE
 
@@ -1179,8 +978,6 @@ export {
   StatsSection,
   SpecialServicesSection,
   TestimonialsSection,
-  TeamSection,
   AppointmentSection,
   RecentNewsSection,
-  BottomCTASection,
 };

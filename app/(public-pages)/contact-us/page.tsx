@@ -49,8 +49,8 @@ const CONTACT_INFO = [
   {
     icon: FaMapMarkerAlt,
     label: "Visit us",
-    value: "1st Floor, Unga House, Westlands Rd",
-    href: "https://maps.google.com/?q=Westlands+Nairobi",
+    value: "1st Floor, XYC, South B",
+    href: "https://maps.google.com/?q=SouthB+Nairobi",
     note: "Nairobi, Kenya",
   },
 ];
@@ -364,7 +364,7 @@ export default function ContactPage() {
               {/* Map */}
               <div className="relative min-h-[350px] flex-1">
                 <iframe
-                  src="https://maps.google.com/maps?q=Westlands+Nairobi&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7977.549074472494!2d36.82745199332394!3d-1.3106166186464348!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f11a9d644a551%3A0xffc84960ca560e99!2sSouth%20B%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1775546184846!5m2!1sen!2ske"
                   title="The Animal Doctor Vet Clinic location"
                   className="absolute inset-0 h-full w-full"
                   style={{ border: 0 }}
@@ -390,9 +390,9 @@ export default function ContactPage() {
                         className="mt-0.5 text-xs leading-relaxed"
                         style={{ color: C.beigeLt }}
                       >
-                        1st Floor, Unga House
+                        1st Floor, XYC House
                         <br />
-                        Westlands Road, Nairobi
+                        South B, Nairobi
                       </p>
                     </div>
                   </div>

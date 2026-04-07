@@ -37,49 +37,49 @@ const C = {
 const services = [
   {
     name: "Wellness Exams",
-    description: "Routine check-ups, weight monitoring & preventive care",
+    description: "Routine check-ups and preventive care for your pet",
     href: "/our-services/wellness-service",
     icon: FaHeart,
   },
   {
     name: "Vaccinations & Deworming",
-    description: "Core & lifestyle vaccines, parasite prevention plans",
+    description: "Core and lifestyle vaccines plus parasite prevention",
     href: "/our-services/vaccinations-service",
     icon: FaShieldAlt,
   },
   {
     name: "Spay, Neuter & Surgery",
-    description: "Sterilisation, soft-tissue & orthopaedic procedures",
+    description: "Safe sterilisation and soft-tissue procedures",
     href: "/our-services/surgery-service",
     icon: FaCut,
   },
   {
     name: "Dental Care",
-    description: "Cleaning, extractions & oral health assessments",
+    description: "Teeth cleaning, extractions, and oral exams",
     href: "/our-services/dental-service",
     icon: FaTooth,
   },
   {
     name: "Lab & Diagnostics",
-    description: "In-house blood work, X-rays, ultrasound & urinalysis",
+    description: "Blood tests, X-rays, ultrasound, and urinalysis",
     href: "/our-services/diagnostics-service",
     icon: FaFlask,
   },
   {
     name: "Pet Grooming",
-    description: "Bathing, coat trimming, nail clipping & ear cleaning",
+    description: "Baths, trims, nail clipping, and ear care",
     href: "/our-services/grooming-service",
     icon: MdSpa,
   },
   {
     name: "Emergency & Critical Care",
-    description: "24/7 urgent treatment for accidents, poisoning & trauma",
+    description: "24/7 urgent treatment for accidents or trauma",
     href: "/our-services/emergency-service",
     icon: MdEmergency,
   },
   {
     name: "House & Farm Visits",
-    description: "Mobile vet care for pets at home & livestock on-site",
+    description: "Mobile vet care at home or on your farm",
     href: "/our-services/housecalls-service",
     icon: FaTruck,
   },
@@ -430,9 +430,7 @@ export default function Header() {
         </nav>
       </header>
 
-      {/* ══════════════════════════════════════════════════
-          Mobile menu — outside <header> to avoid stacking
-      ══════════════════════════════════════════════════ */}
+      {/* Mobile menu — outside <header> to avoid stacking */}
 
       {/* Backdrop */}
       <div

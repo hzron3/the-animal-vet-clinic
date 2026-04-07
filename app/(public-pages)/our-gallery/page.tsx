@@ -58,37 +58,49 @@ const ALBUMS: Album[] = [
     description:
       "Routine check-ups, weight monitoring, and preventive care visits.",
     icon: FaHeart,
-    cover: "/gallery/wellness-checkup.jpg",
+    cover: "/gallery/wellness-exams.jpg",
     photos: [
       {
-        src: "/gallery/wellness-checkup.jpg",
-        alt: "Vet examining a golden retriever",
+        src: "/gallery/wellness-exams.jpg",
+        alt: "Vet performing a wellness exam",
         caption:
-          "Dr. Joseph performing a nose-to-tail wellness exam on a two-year-old golden retriever.",
+          "A nose-to-tail wellness exam — the foundation of preventive care for every pet.",
       },
       {
-        src: "/gallery/puppy-weighin.jpg",
-        alt: "Puppy on the weighing scale",
+        src: "/gallery/wellness-exams-1.jpg",
+        alt: "Wellness check with attentive vet",
         caption:
-          "First weigh-in for an 8-week-old German Shepherd puppy — tracking growth milestones from day one.",
+          "Careful listening and observation during a routine check-up catches problems early.",
       },
       {
-        src: "/gallery/cat-exam.jpg",
-        alt: "Cat being gently examined",
-        caption:
-          "Dr. Amina checking heart and lung sounds on a Persian cat using low-stress handling techniques.",
-      },
-      {
-        src: "/gallery/wellness-discussion.jpg",
-        alt: "Vet discussing results with pet owner",
+        src: "/gallery/wellness-exams-2.jpg",
+        alt: "Vet and pet during examination",
         caption:
           "Every wellness visit ends with a clear plan — diet advice, vaccination schedule, and next appointment.",
       },
       {
-        src: "/gallery/senior-dog-exam.jpg",
-        alt: "Senior dog wellness check",
+        src: "/gallery/wellness-exams-3.jpg",
+        alt: "Senior pet wellness check",
         caption:
           "Twice-yearly exams for senior pets catch age-related changes before they become serious.",
+      },
+      {
+        src: "/gallery/checkup-frequency.jpg",
+        alt: "Routine check-up in progress",
+        caption:
+          "Routine check-ups keep your pet's health baseline well documented year over year.",
+      },
+      {
+        src: "/gallery/consultation.jpg",
+        alt: "Vet discussing results with owner",
+        caption:
+          "We take time to explain every finding — so you leave informed and confident.",
+      },
+      {
+        src: "/gallery/happy-pet.jpg",
+        alt: "Happy pet after wellness exam",
+        caption:
+          "A relaxed, happy patient — low-stress handling is central to how we work.",
       },
     ],
   },
@@ -98,31 +110,37 @@ const ALBUMS: Album[] = [
     description:
       "Puppy and kitten starter series, boosters, and parasite prevention.",
     icon: FaShieldAlt,
-    cover: "/gallery/puppy-vaccine.jpg",
+    cover: "/gallery/vaccinations-deworming.jpg",
     photos: [
       {
-        src: "/gallery/puppy-vaccine.jpg",
+        src: "/gallery/vaccinations-deworming.jpg",
+        alt: "Vaccination in progress",
+        caption:
+          "First DHPP vaccine for a puppy — the start of lifelong protection.",
+      },
+      {
+        src: "/gallery/vaccinations-deworming-1.jpg",
         alt: "Puppy receiving first vaccination",
         caption:
-          "First DHPP vaccine for a 9-week-old mixed-breed puppy — the start of lifelong protection.",
+          "Quick, gentle, done — vaccinations at our clinic are a stress-free experience.",
       },
       {
-        src: "/gallery/kitten-vaccine.jpg",
-        alt: "Kitten vaccination",
+        src: "/gallery/vaccinations-deworming-2.jpg",
+        alt: "Kitten vaccination session",
         caption:
-          "A 10-week-old tabby kitten receiving her core FVRCP vaccination. Quick, gentle, done.",
+          "Core kitten vaccinations administered with calm, careful handling.",
       },
       {
-        src: "/gallery/vaccine-card.jpg",
-        alt: "Vaccination record card",
+        src: "/gallery/vaccinations-deworming-3.jpg",
+        alt: "Deworming treatment",
         caption:
-          "Every pet gets a vaccination card with a personalised schedule and SMS reminders for every booster.",
+          "Deworming runs alongside every vaccination schedule — a complete parasite prevention programme.",
       },
       {
-        src: "/gallery/rabies-cert.jpg",
-        alt: "Rabies vaccination certificate",
+        src: "/gallery/vaccinations-deworming-4.jpg",
+        alt: "Booster vaccination visit",
         caption:
-          "Official rabies certification for county licensing, boarding, and international travel requirements.",
+          "Annual boosters keep immunity strong. We send SMS reminders so you never miss a dose.",
       },
     ],
   },
@@ -141,28 +159,28 @@ const ALBUMS: Album[] = [
           "Our surgical suite with heated table, pulse oximeter, capnograph, and ECG — full monitoring for every patient.",
       },
       {
-        src: "/gallery/surgery-monitoring.jpg",
-        alt: "Anaesthetic monitoring screen",
+        src: "/gallery/surgery-1.jpg",
+        alt: "Surgery in progress",
         caption:
-          "Real-time vital signs during a spay procedure — heart rate, oxygen, CO₂, and temperature tracked every minute.",
+          "Real-time vital signs tracked throughout every procedure — heart rate, oxygen, CO₂, and temperature.",
       },
       {
-        src: "/gallery/recovery-ward.jpg",
-        alt: "Post-surgery recovery ward",
+        src: "/gallery/surgery-2.jpg",
+        alt: "Surgical team at work",
+        caption:
+          "Sterile technique and meticulous preparation underpin every operation we perform.",
+      },
+      {
+        src: "/gallery/surgery-3.jpg",
+        alt: "Post-surgery recovery",
         caption:
           "Our warm, quiet recovery ward where patients wake up under the watch of a trained veterinary nurse.",
       },
       {
-        src: "/gallery/spay-discharge.jpg",
-        alt: "Dog going home after spay",
+        src: "/gallery/surgery-4.jpg",
+        alt: "Patient ready for discharge after surgery",
         caption:
-          "Happy and comfortable just 4 hours after spay surgery — ready to go home with a clear recovery plan.",
-      },
-      {
-        src: "/gallery/surgery-prep.jpg",
-        alt: "Surgical preparation",
-        caption:
-          "Sterile prep before a mass removal. Every instrument accounted for, every protocol followed.",
+          "Happy and comfortable after surgery — discharged with a clear recovery plan and follow-up call.",
       },
     ],
   },
@@ -172,31 +190,31 @@ const ALBUMS: Album[] = [
     description:
       "Scaling, polishing, X-rays, extractions, and oral health assessments.",
     icon: FaTooth,
-    cover: "/gallery/dental-scaling.jpg",
+    cover: "/gallery/dental-care-1.jpg",
     photos: [
       {
-        src: "/gallery/dental-scaling.jpg",
+        src: "/gallery/dental-care-1.jpg",
         alt: "Ultrasonic dental scaling",
         caption:
           "Ultrasonic scaling removing years of tartar build-up. The before and after is always dramatic.",
       },
       {
-        src: "/gallery/dental-xray.jpg",
-        alt: "Dental X-ray showing root abscess",
+        src: "/gallery/dental-care-2.jpg",
+        alt: "Dental examination under anaesthesia",
         caption:
-          "A dental X-ray revealing a root abscess invisible to the naked eye — this is why we X-ray every dental patient.",
+          "A thorough oral examination — charting every tooth before treatment begins.",
       },
       {
-        src: "/gallery/clean-teeth.jpg",
-        alt: "Clean teeth after dental procedure",
+        src: "/gallery/dental-care-3.jpg",
+        alt: "Dental cleaning in progress",
         caption:
-          "Sparkling results after a full dental cleaning. This dog hadn't had a dental in 5 years.",
+          "Full dental cleaning and polish — healthy gums and fresh breath restored.",
       },
       {
-        src: "/gallery/dental-before-after.jpg",
-        alt: "Before and after dental cleaning",
+        src: "/gallery/dental-care-4.jpg",
+        alt: "Post-dental check",
         caption:
-          "Before and after — heavy calculus removed, gums already healing. The pet can eat comfortably again.",
+          "After a complete dental — gums already healing, pet eating comfortably again.",
       },
     ],
   },
@@ -206,31 +224,37 @@ const ALBUMS: Album[] = [
     description:
       "In-house blood work, digital X-ray, ultrasound, and rapid testing.",
     icon: FaFlask,
-    cover: "/gallery/lab-analyser.jpg",
+    cover: "/gallery/lab.jpg",
     photos: [
       {
-        src: "/gallery/lab-analyser.jpg",
-        alt: "In-house haematology analyser",
+        src: "/gallery/lab.jpg",
+        alt: "In-house diagnostics lab",
         caption:
-          "Our in-house analyser delivers CBC and chemistry results in under 15 minutes — no waiting days for answers.",
+          "Our in-house lab delivers CBC and chemistry results in under 15 minutes — no waiting days for answers.",
       },
       {
-        src: "/gallery/xray-dog.jpg",
-        alt: "Digital X-ray of a dog's chest",
+        src: "/gallery/lab-1.jpg",
+        alt: "Lab analyser in use",
         caption:
-          "A digital chest X-ray helping diagnose a heart condition. Image quality comparable to human hospital radiography.",
+          "Automated haematology and biochemistry analysers for rapid, accurate blood work.",
       },
       {
-        src: "/gallery/ultrasound-scan.jpg",
-        alt: "Abdominal ultrasound in progress",
+        src: "/gallery/lab-2.jpg",
+        alt: "Sample processing",
         caption:
-          "Abdominal ultrasound confirming a pregnancy in a Labrador — 7 healthy puppies on the way.",
+          "Every sample is processed with precision — reliable results drive the right treatment decisions.",
       },
       {
-        src: "/gallery/microscopy.jpg",
-        alt: "Microscope analysis of blood smear",
+        src: "/gallery/lab-3.jpg",
+        alt: "Microscopy analysis",
         caption:
           "Examining a blood smear under the microscope — hands-on diagnostics complement our automated analysers.",
+      },
+      {
+        src: "/gallery/lab-4.jpg",
+        alt: "Diagnostic equipment",
+        caption:
+          "Digital X-ray, ultrasound, and rapid in-house testing — comprehensive diagnostics under one roof.",
       },
     ],
   },
@@ -240,37 +264,37 @@ const ALBUMS: Album[] = [
     description:
       "Bathing, breed trims, nail clipping, ear cleaning, and coat care.",
     icon: MdSpa,
-    cover: "/gallery/dog-bath.jpg",
+    cover: "/gallery/pet-grooming.jpg",
     photos: [
       {
-        src: "/gallery/dog-bath.jpg",
-        alt: "Dog being bathed",
+        src: "/gallery/pet-grooming.jpg",
+        alt: "Professional pet grooming",
         caption:
-          "Bath time for a Boerboel — warm water, vet-grade shampoo, and a lot of patience with this 45 kg gentle giant.",
+          "Warm water, vet-grade shampoo, and expert hands — grooming done right.",
       },
       {
-        src: "/gallery/poodle-trim.jpg",
-        alt: "Poodle getting a breed trim",
+        src: "/gallery/pet-grooming-1.jpg",
+        alt: "Dog being groomed",
         caption:
-          "A classic Poodle trim in progress. Our groomer knows breed standards and pet-friendly adaptations.",
+          "Breed-specific trims carried out by our experienced grooming specialist.",
       },
       {
-        src: "/gallery/cat-groom.jpg",
-        alt: "Cat being blow-dried",
+        src: "/gallery/pet-grooming-2.jpg",
+        alt: "Grooming session in progress",
         caption:
-          "A Persian cat after a full groom — mat-free, clean, and surprisingly relaxed about the whole experience.",
+          "Every groom includes a health check — we note any lumps, skin changes, or ear concerns.",
       },
       {
-        src: "/gallery/nail-clip.jpg",
-        alt: "Nail clipping on a calm dog",
+        src: "/gallery/pet-grooming-3.jpg",
+        alt: "Coat brushing and styling",
         caption:
-          "Nail clipping is part of every full groom. Overgrown nails affect posture and joint health over time.",
+          "Mat-free, clean, and freshly styled — exactly how every groom should end.",
       },
       {
-        src: "/gallery/groomed-shih-tzu.jpg",
-        alt: "Freshly groomed Shih Tzu",
+        src: "/gallery/pet-grooming-4.jpg",
+        alt: "Freshly groomed pet",
         caption:
-          "Teddy bear cut on a Shih Tzu — fresh, fluffy, and ready to strut. Bandana included, obviously.",
+          "Nail clip, ear clean, full bath, and trim — the complete groom package.",
       },
     ],
   },
@@ -280,25 +304,37 @@ const ALBUMS: Album[] = [
     description:
       "24/7 triage, stabilisation, IV therapy, and emergency surgery.",
     icon: MdEmergency,
-    cover: "/gallery/emergency-iv.jpg",
+    cover: "/gallery/critical-care.jpg",
     photos: [
       {
-        src: "/gallery/emergency-iv.jpg",
-        alt: "Emergency IV fluid therapy",
+        src: "/gallery/critical-care.jpg",
+        alt: "Emergency critical care",
         caption:
-          "IV fluid resuscitation on a dehydrated puppy brought in at 2 AM. Our emergency team never sleeps.",
+          "IV fluid resuscitation and rapid stabilisation — our emergency team is always ready.",
       },
       {
-        src: "/gallery/emergency-stabilise.jpg",
-        alt: "Stabilising a trauma patient",
+        src: "/gallery/critical-care-1.jpg",
+        alt: "Emergency triage",
         caption:
-          "Rapid triage and stabilisation after a road traffic accident. Pain relief and IV access are always first.",
+          "Rapid triage and stabilisation after trauma. Pain relief and IV access are always first.",
       },
       {
-        src: "/gallery/emergency-oxygen.jpg",
-        alt: "Oxygen therapy for a cat",
+        src: "/gallery/critical-care-2.jpg",
+        alt: "Critical care monitoring",
         caption:
-          "Oxygen supplementation for a cat in respiratory distress. Calm, focused care when it matters most.",
+          "Continuous monitoring during critical care — every parameter tracked, every change acted on.",
+      },
+      {
+        src: "/gallery/critical-care-3.jpg",
+        alt: "Emergency treatment in progress",
+        caption:
+          "Calm, focused emergency care when it matters most. Our protocols are rehearsed and precise.",
+      },
+      {
+        src: "/gallery/critical-care-4.jpg",
+        alt: "Patient recovering after emergency",
+        caption:
+          "Recovery after a critical episode — close monitoring continues until the patient is stable.",
       },
     ],
   },
@@ -308,31 +344,25 @@ const ALBUMS: Album[] = [
     description:
       "Mobile vet care for pets at home and livestock visits across Central Kenya.",
     icon: FaTruck,
-    cover: "/gallery/farm-cattle.jpg",
+    cover: "/gallery/house-farm-visits.jpg",
     photos: [
       {
-        src: "/gallery/farm-cattle.jpg",
-        alt: "Vet examining cattle on a Kiambu farm",
+        src: "/gallery/house-farm-visits.jpg",
+        alt: "Farm and house call visit",
         caption:
           "Herd health assessment on a dairy farm in Kiambu County — body condition, udder health, and parasite load.",
       },
       {
-        src: "/gallery/farm-pregnancy.jpg",
-        alt: "Portable ultrasound pregnancy check",
+        src: "/gallery/house-farm-visits-1.jpg",
+        alt: "Livestock farm visit",
         caption:
-          "Confirming pregnancy in a Friesian cow using our portable ultrasound — results right there in the field.",
+          "Confirming pregnancy using our portable ultrasound — results right there in the field.",
       },
       {
-        src: "/gallery/home-visit-senior.jpg",
-        alt: "Home visit for a senior dog",
+        src: "/gallery/house-farm-visits-2.jpg",
+        alt: "Home visit for a pet",
         caption:
-          "A gentle wellness exam at home for a 13-year-old Labrador who finds car rides stressful.",
-      },
-      {
-        src: "/gallery/poultry-vacc.jpg",
-        alt: "Poultry vaccination drive",
-        caption:
-          "Mass vaccination for a smallholder poultry flock in Machakos — Newcastle disease protection at farm-gate prices.",
+          "A gentle wellness exam at home for pets who find clinic visits stressful.",
       },
       {
         src: "/gallery/mobile-unit.jpg",
@@ -346,7 +376,7 @@ const ALBUMS: Album[] = [
     key: "clinic",
     title: "Our Clinic",
     description:
-      "A tour of our Westlands facility — reception, exam rooms, lab, and pharmacy.",
+      "A tour of our South B facility — reception, exam rooms, lab, and pharmacy.",
     icon: FaBuilding,
     cover: "/gallery/clinic-exterior.jpg",
     photos: [
@@ -354,92 +384,53 @@ const ALBUMS: Album[] = [
         src: "/gallery/clinic-exterior.jpg",
         alt: "The Animal Doctor clinic entrance",
         caption:
-          "Our Westlands clinic — designed to feel welcoming from the moment you walk through the door.",
+          "Our South B clinic — designed to feel welcoming from the moment you walk through the door.",
       },
       {
-        src: "/gallery/reception.jpg",
-        alt: "Bright reception area",
+        src: "/gallery/founder-vet-clinic.jpg",
+        alt: "Founder at the clinic",
         caption:
-          "The reception area with separate dog and cat waiting zones to keep everyone calm.",
+          "Dr. Sarah Kamau, founder — building a clinic where every animal is treated like family.",
       },
       {
-        src: "/gallery/exam-room.jpg",
-        alt: "Modern examination room",
+        src: "/gallery/appointment.jpg",
+        alt: "Booking an appointment at reception",
         caption:
-          "One of three examination rooms — height-adjustable table, digital scale, and good natural light.",
+          "Easy appointment booking at reception or online — we work around your schedule.",
       },
       {
-        src: "/gallery/pharmacy.jpg",
-        alt: "In-clinic pharmacy",
+        src: "/gallery/happy-client.jpg",
+        alt: "Happy client and pet at clinic",
         caption:
-          "Our in-house pharmacy stocks over 200 veterinary medications. No separate pharmacy trip needed.",
+          "A happy client leaving with their healthy pet — the moment that makes everything worthwhile.",
+      },
+      {
+        src: "/gallery/pet-care.jpg",
+        alt: "Pet care at the clinic",
+        caption:
+          "Attentive, unhurried care in a calm environment — the standard we hold ourselves to every day.",
       },
     ],
   },
   {
-    key: "team",
-    title: "Our Team",
+    key: "nutrition",
+    title: "Nutrition & Advice",
     description:
-      "The people behind the care — vets, nurses, groomers, and support staff.",
-    icon: FaUsers,
-    cover: "/gallery/team-photo.jpg",
+      "Dietary consultations, prescription diets, and feeding guidance.",
+    icon: FaHeart,
+    cover: "/gallery/dog-nutrition.jpg",
     photos: [
       {
-        src: "/gallery/team-photo.jpg",
-        alt: "The full Animal Doctor team",
+        src: "/gallery/dog-nutrition.jpg",
+        alt: "Dog nutrition consultation",
         caption:
-          "The full team outside our Westlands clinic — 15 people united by a love of animals.",
+          "A personalised nutrition plan makes a visible difference — better coat, healthier weight, more energy.",
       },
       {
-        src: "/gallery/team-training.jpg",
-        alt: "Team CPE training session",
+        src: "/gallery/cat-pain-signs.jpg",
+        alt: "Cat health and dietary assessment",
         caption:
-          "Monthly case discussion and skills workshop — continuous learning is non-negotiable here.",
-      },
-      {
-        src: "/gallery/dr-sarah.jpg",
-        alt: "Dr. Sarah Kamau with a patient",
-        caption:
-          "Dr. Sarah with a long-time patient. Relationships built over years of trust.",
-      },
-      {
-        src: "/gallery/team-celebrate.jpg",
-        alt: "Team celebration",
-        caption:
-          "Celebrating 10,000 patients treated — a milestone that belongs to the whole team.",
-      },
-    ],
-  },
-  {
-    key: "community",
-    title: "Community",
-    description: "Free vaccination drives, school visits, and adoption events.",
-    icon: MdPets,
-    cover: "/gallery/community-vacc-drive.jpg",
-    photos: [
-      {
-        src: "/gallery/community-vacc-drive.jpg",
-        alt: "Free vaccination drive in Kibera",
-        caption:
-          "Our quarterly free rabies vaccination drive in Kibera — over 200 dogs vaccinated in a single Saturday.",
-      },
-      {
-        src: "/gallery/school-visit.jpg",
-        alt: "School visit teaching pet care",
-        caption:
-          "Teaching responsible pet ownership at a primary school in Lavington. The kids always have the best questions.",
-      },
-      {
-        src: "/gallery/adoption-day.jpg",
-        alt: "Pet adoption event",
-        caption:
-          "Adoption day at the clinic — 12 rescued dogs and cats found new homes. We partner with local shelters monthly.",
-      },
-      {
-        src: "/gallery/community-deworming.jpg",
-        alt: "Free deworming outreach",
-        caption:
-          "Community deworming event in Mathare — free treatment and parasite education for pet owners.",
+          "Recognising pain and discomfort informs dietary and treatment decisions for chronic conditions.",
       },
     ],
   },

@@ -19,125 +19,131 @@ export default function HousecallsPage() {
     <ServicePageLayout
       badge="Mobile vet"
       badgeIcon={FaTruck}
-      title="House & Farm Visits"
-      tagline="Quality vet care, delivered to your doorstep."
-      heroImage="https://placedog.net/250"
+      title="House and Farm Visits"
+      tagline="Quality veterinary care delivered to your doorstep"
+      heroImage="/gallery/house-farm-visits-1.jpg"
       heroImageAlt="Mobile veterinary unit on a farm visit in Kiambu"
       intro={[
-        "Some pets get dangerously stressed in a clinic setting — and some patients simply can't be transported. Our mobile veterinary unit brings the same standard of care we deliver in-clinic directly to your home or farm, wherever you are in Nairobi or the surrounding counties.",
-        "House calls for pets are ideal for senior animals with mobility issues, multi-pet households where bringing everyone in is impractical, aggressive or highly anxious pets that behave better in their own territory, and end-of-life care where comfort and dignity matter most. We can perform wellness exams, vaccinations, blood draws, wound care, and even minor procedures at your home.",
-        "Farm and livestock visits cover herd health assessments, vaccination drives, reproductive services (pregnancy diagnosis, artificial insemination), dehorning, hoof trimming, mastitis treatment, and diagnosis of common cattle, goat, sheep, and poultry diseases. We bring portable diagnostic equipment — including a centrifuge, rapid test kits, and a mobile ultrasound — so many results are available on-site.",
-        "We currently serve Nairobi (all areas), Kiambu County, Thika, Limuru, Machakos, and Kajiado. Farm visits are scheduled Monday to Saturday; pet house calls can be arranged any day with 24-hour notice.",
+        "Some pets experience extreme stress in a clinic setting and some animals cannot be transported safely. Our mobile veterinary unit brings the same level of care we provide in-clinic directly to your home or farm anywhere in Nairobi or the surrounding counties.",
+        "House visits are ideal for senior pets with limited mobility, multi-pet households where transporting all animals is difficult, highly anxious or aggressive pets who are calmer in familiar surroundings, and end-of-life care where comfort and dignity are paramount. We provide wellness exams, vaccinations, blood sample collection, wound treatment, and minor procedures at your location.",
+        "Farm and livestock visits focus on herd health management, vaccination campaigns, reproductive services such as pregnancy diagnosis and artificial insemination, hoof and horn care, mastitis treatment, and diagnosis of common diseases in cattle, goats, sheep, and poultry. Our mobile team carries portable diagnostic tools including centrifuges, rapid test kits, and mobile ultrasound so many results are available immediately on-site.",
+        "We currently serve all areas of Nairobi, Kiambu County, Thika, Limuru, Machakos, and Kajiado. Farm visits are scheduled from Monday to Saturday, while pet house visits can be arranged any day with twenty-four-hour notice.",
       ]}
       highlights={[
         {
           icon: FaHome,
-          title: "Pet house calls across Nairobi",
+          title: "Pet visits across Nairobi",
           description:
-            "Wellness exams, vaccinations, blood draws, wound care, and end-of-life support — in the comfort of home.",
+            "Wellness exams, vaccinations, blood sampling, wound care, and end-of-life support provided in the comfort of your home.",
         },
         {
           icon: FaSeedling,
           title: "Farm visits across Central Kenya",
           description:
-            "Herd health, disease investigation, reproductive services, and vaccination drives for cattle, goats, sheep, and poultry.",
+            "Herd health checks, disease investigations, vaccination campaigns, and reproductive services for cattle, goats, sheep, and poultry.",
         },
         {
           icon: FaBriefcaseMedical,
           title: "Portable diagnostics on-site",
           description:
-            "Mobile ultrasound, centrifuge, rapid blood tests, and treatment kits — so we diagnose and treat in one visit.",
+            "Mobile ultrasound, centrifuge, rapid blood tests, and treatment kits allow us to diagnose and start treatment in a single visit.",
         },
         {
           icon: FaMapMarkedAlt,
-          title: "Wide coverage area",
+          title: "Extensive coverage area",
           description:
-            "Nairobi, Kiambu, Thika, Limuru, Machakos, and Kajiado. Contact us to check if your area is covered.",
+            "Nairobi, Kiambu, Thika, Limuru, Machakos, and Kajiado. Reach out to confirm if your location is included.",
         },
         {
           icon: MdElderly,
-          title: "Senior & palliative care",
+          title: "Senior and palliative care",
           description:
-            "For older pets who find travel distressing, we bring gentle examinations and pain management to their bed.",
+            "For older pets who find travel stressful, we bring gentle examinations and pain management directly to them at home.",
         },
         {
           icon: FaHorseHead,
-          title: "Large animal expertise",
+          title: "Expertise with large animals",
           description:
-            "Our farm vet team has years of field experience with dairy cattle, beef herds, goats, sheep, and poultry flocks.",
+            "Our farm veterinary team has extensive experience with dairy and beef cattle, goats, sheep, and poultry, providing field care with professionalism and efficiency.",
         },
       ]}
       includes={[
-        "Wellness exams at home",
-        "Vaccinations & deworming (pets & livestock)",
-        "Blood sample collection for lab work",
-        "Wound treatment & bandaging",
-        "Microchipping",
-        "Herd health assessments",
-        "Pregnancy diagnosis (ultrasound & palpation)",
-        "Artificial insemination (cattle)",
-        "Dehorning & hoof trimming",
-        "End-of-life euthanasia & support",
+        "Wellness examinations at your home",
+        "Vaccinations and deworming for pets and livestock",
+        "Blood sample collection for laboratory analysis",
+        "Wound care and bandaging",
+        "Microchipping for pets",
+        "Herd health assessments and treatment plans",
+        "Pregnancy diagnosis using ultrasound or palpation",
+        "Artificial insemination services for cattle",
+        "Horn care and hoof trimming",
+        "End-of-life euthanasia with compassionate support",
       ]}
       process={[
         {
           step: 1,
-          title: "Book the visit",
+          title: "Schedule your visit",
           description:
-            "Call, WhatsApp, or book online. Describe the animals, location, and what you need — we'll confirm a visit window.",
+            "Call, message, or book online. Share details about your animals, location, and the services needed and we will confirm a suitable visit window.",
         },
         {
           step: 2,
-          title: "We come to you",
+          title: "We arrive fully prepared",
           description:
-            "Our mobile unit arrives fully stocked with medications, diagnostics, vaccines, and surgical kits.",
+            "Our mobile unit comes equipped with medications, diagnostic tools, vaccines, and minor surgical kits to provide comprehensive care.",
         },
         {
           step: 3,
-          title: "On-site care",
+          title: "On-site veterinary care",
           description:
-            "Examinations, treatments, and sample collection happen on your property. Results for portable tests are available immediately.",
+            "Examinations, treatments, and sample collection are performed on your property. Portable tests provide immediate results where possible.",
         },
         {
           step: 4,
-          title: "Report & follow-up",
+          title: "Report and follow-up",
           description:
-            "You receive a written visit report, any lab results by email/WhatsApp, and a follow-up plan if needed.",
+            "You receive a detailed written report along with lab results via email or WhatsApp and a recommended follow-up plan if required.",
         },
       ]}
-      pricingNote="Pet house calls from KSh 3,500 (Nairobi) — includes consultation and mileage. Farm visits quoted based on herd size, services required, and distance. Group vaccination drives are discounted per head."
+      pricingNote="Pet house visits start at KSh 3,500 in Nairobi including consultation and mileage. Farm visits are quoted based on herd size, required services, and travel distance. Group vaccination campaigns are charged per head with discounted rates for large numbers."
       gallery={[
         {
-          src: "https://placedog.net/251",
-          alt: "Vet examining cattle on a Kiambu farm",
+          src: "/gallery/house-farm-visits-2.jpg",
+          alt: "Veterinarian examining cattle on a farm in Kiambu",
         },
         {
-          src: "https://placedog.net/252",
-          alt: "Mobile ultrasound pregnancy check",
+          src: "/gallery/house-farm-visits-1.jpg",
+          alt: "Mobile ultrasound pregnancy check in progress",
         },
-        { src: "https://placedog.net/253", alt: "Home visit for a senior dog" },
-        { src: "https://placedog.net/254", alt: "Poultry vaccination drive" },
+        {
+          src: "/gallery/house-farm-visits.jpg",
+          alt: "Senior dog receiving home care visit",
+        },
+        {
+          src: "/gallery/house-farm-visits-2.jpg",
+          alt: "Vaccination campaign for poultry on a farm",
+        },
       ]}
       faqs={[
         {
           q: "How far do you travel for house calls?",
-          a: "We cover all of Nairobi, Kiambu County, Thika, Limuru, Machakos, and Kajiado. If you're outside these areas, contact us — we may still be able to arrange a visit or recommend a local vet.",
+          a: "We serve all areas of Nairobi, Kiambu County, Thika, Limuru, Machakos, and Kajiado. If you are outside these regions, contact us as we may be able to arrange a visit or recommend a trusted local veterinary provider.",
         },
         {
           q: "Can you perform surgery during a house call?",
-          a: "We can perform minor procedures at home (wound suturing, abscess drainage). Major surgeries require our clinic's sterile environment and monitoring equipment. We'll advise during the consultation.",
+          a: "Minor procedures such as wound suturing and abscess drainage can be done at home. Major surgeries require our clinic where sterile equipment and full monitoring are available. We advise you on the best approach during booking.",
         },
         {
-          q: "How do I prepare for a farm visit?",
-          a: "Have the animals you want examined in a crush or pen ready before arrival. Ensure there's clean water available. If you need specific vaccinations, let us know in advance so we bring the right stock.",
+          q: "How should I prepare for a farm visit?",
+          a: "Ensure the animals needing care are in a crush or secure pen. Provide access to clean water and inform us of any vaccinations or treatments needed so we bring the correct supplies.",
         },
         {
-          q: "Do you offer end-of-life euthanasia at home?",
-          a: "Yes. We believe that when the time comes, your pet deserves to be in a familiar, comfortable place surrounded by family. We handle the entire process with compassion and dignity, including aftercare arrangements.",
+          q: "Do you provide end-of-life care at home?",
+          a: "Yes. We conduct compassionate end-of-life care for pets in familiar surroundings with dignity, support for family members, and guidance for aftercare.",
         },
         {
-          q: "Is it more expensive than coming to the clinic?",
-          a: "There is a mileage/visit fee on top of the standard consultation to cover travel time and transport. However, for multi-pet households or farm herds, house visits are often more cost-effective than transporting all animals individually.",
+          q: "Is a house call more expensive than visiting the clinic?",
+          a: "A travel fee is added to cover distance and time. However, for multi-pet households or farm herds, mobile visits are often more convenient and cost effective than transporting all animals individually.",
         },
       ]}
       related={[
@@ -148,15 +154,15 @@ export default function HousecallsPage() {
           icon: FaHeart,
         },
         {
-          name: "Vaccinations & Deworming",
+          name: "Vaccinations and Deworming",
           href: "/our-services/vaccinations-service",
-          description: "On-farm vaccination drives",
+          description: "On-farm vaccination campaigns",
           icon: FaShieldAlt,
         },
         {
-          name: "Emergency & Critical Care",
+          name: "Emergency and Critical Care",
           href: "/our-services/emergency-service",
-          description: "Urgent farm calls available",
+          description: "Rapid response farm visits for urgent cases",
           icon: MdEmergency,
         },
       ]}
