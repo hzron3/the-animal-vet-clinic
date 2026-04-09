@@ -67,7 +67,7 @@ const SLIDES = [
     subtitle:
       "Our experienced team is here to support your pet at every stage of life with personalized, compassionate care.",
     cta: "Contact Our Clinic",
-    ctaHref: "/contact",
+    ctaHref: "/contact-us",
   },
 ];
 
@@ -146,13 +146,13 @@ function HeroSection() {
       {/* Navigation arrows */}
       <button
         onClick={prev}
-        className="absolute left-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+        className="absolute left-4 top-1/2 z-10 hidden sm:flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
       >
         <FaChevronLeft className="h-4 w-4" />
       </button>
       <button
         onClick={next}
-        className="absolute right-4 top-1/2 z-10 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+        className="absolute right-4 top-1/2 z-10 hidden sm:flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-xl bg-white/10 text-white backdrop-blur-sm transition-colors hover:bg-white/20"
       >
         <FaChevronRight className="h-4 w-4" />
       </button>

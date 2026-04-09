@@ -509,6 +509,7 @@ export default function Header() {
                 key={item.name}
                 href={item.href}
                 className="flex items-center gap-x-3 rounded-lg py-2.5 px-3 text-sm font-medium text-gray-800 transition-colors"
+                onClick={() => setMobileMenuOpen(false)}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.backgroundColor = C.cream;
                   e.currentTarget.style.color = C.green;
@@ -536,6 +537,7 @@ export default function Header() {
                 key={link.name}
                 href={link.href}
                 className="block py-3 text-[15px] font-semibold text-gray-900 transition-colors"
+                onClick={() => setMobileMenuOpen(false)}
                 onMouseEnter={(e) => (e.currentTarget.style.color = C.green)}
                 onMouseLeave={(e) => (e.currentTarget.style.color = "")}
               >
@@ -549,6 +551,7 @@ export default function Header() {
             <Link
               href="/book-appointment"
               className="flex items-center justify-center gap-x-2 rounded-xl py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              onClick={() => setMobileMenuOpen(false)}
               style={{ backgroundColor: C.green }}
             >
               <FaCalendarAlt className="h-4 w-4" />
@@ -559,6 +562,7 @@ export default function Header() {
               <Link
                 href="tel:+254700000000"
                 className="flex items-center justify-center gap-x-2 rounded-xl border border-gray-200 py-2.5 text-sm font-semibold text-gray-700 transition-colors"
+                onClick={() => setMobileMenuOpen(false)}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = C.green;
                   e.currentTarget.style.color = C.green;
@@ -574,6 +578,7 @@ export default function Header() {
               <Link
                 href="https://wa.me/254700000000"
                 className="flex items-center justify-center gap-x-2 rounded-xl border border-gray-200 py-2.5 text-sm font-semibold text-gray-700 transition-colors"
+                onClick={() => setMobileMenuOpen(false)}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = C.green;
                   e.currentTarget.style.color = C.green;
@@ -591,6 +596,7 @@ export default function Header() {
             <Link
               href="/login"
               className="flex items-center justify-center gap-x-2 rounded-xl border border-gray-200 py-2.5 text-sm font-semibold text-gray-600 transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
               onMouseEnter={(e) => {
                 e.currentTarget.style.borderColor = C.green;
                 e.currentTarget.style.color = C.green;

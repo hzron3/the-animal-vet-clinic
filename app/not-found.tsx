@@ -61,7 +61,7 @@ export default function NotFound() {
             >
               {/* Replace with your own image, e.g. a curious dog/cat looking around a corner */}
               <Image
-                src="https://placehold.co/600x400"
+                src="/not-found-page.jpg"
                 alt="Curious pet looking around"
                 width={600}
                 height={750}
